@@ -1,0 +1,889 @@
+\documentclass[11pt,reqno]{amsart}
+\usepackage[T1]{fontenc}
+\usepackage{lmodern,amsmath,amssymb,booktabs,array,xurl}
+\usepackage[margin=1.1in]{geometry}
+\usepackage[dvipsnames]{xcolor}
+\usepackage[colorlinks=true,linkcolor=blue!55!black,citecolor=blue!55!black,urlcolor=blue!55!black]{hyperref}
+\numberwithin{equation}{section}
+\newtheorem{theorem}{Theorem}[section]
+\newtheorem{lemma}[theorem]{Lemma}
+\newtheorem{proposition}[theorem]{Proposition}
+\newtheorem{corollary}[theorem]{Corollary}
+\theoremstyle{remark}
+\newtheorem{remark}[theorem]{Remark}
+\newcommand{\N}{\mathbb N}
+\newcommand{\Z}{\mathbb Z}
+\newcommand{\snd}{\operatorname{snd}}
+\newcommand{\card}[1]{\lvert#1\rvert}
+\newcommand{\pplus}[1]{\left(#1\right)_{+}}
+\newcommand{\artifact}[3]{\href{https://github.com/ChanTinPing/Erdos-361/blob/main/evidence/sources/#1/#2}{#3}}
+\newcommand{\core}{research/jsp-000299}
+\newcommand{\high}{research/lottery-high/jsp-000299}
+\title{The lower envelope for forbidden subset sums in a linear interval}
+\author{}
+\date{December 2026}
+\subjclass[2020]{11B13, 11B30, 11P70}
+\keywords{Distinct subset sums, extremal density, Apéry sets, Kneser's theorem, numerical semigroups, exact certificates}
+\begin{document}
+\begin{abstract}
+For \(c>0\), let \(f_c(n)\) be the largest size of a subset of
+\(\{1,\ldots,\lfloor cn\rfloor\}\) having no subset of distinct elements
+with sum \(n\). We determine \(\liminf_{n\to\infty}f_c(n)/n\) for every
+fixed \(c>0\). Together with Matijasevick's upper limit \(c/2\) for
+\(0<c<1\) and the known limit \(c-1/2\) for \(c\geq1\), this determines
+both asymptotic envelopes in Erdős--Graham Problem~\#361.
+For \(0<c\leq 1/4\), writing \(m=\lceil1/c\rceil\), the lower limit is
+\(\max\{1/[m(m+1)],\,c-1/m\}\). Between \(1/4\) and \(1/2\) it has
+twelve explicit pieces, and reflection determines the answer between
+\(1/2\) and \(1\). To show the lower bound is sharp, we prove a matching upper
+bound along any sequence on which \(n\) eventually becomes
+divisible by each fixed positive integer. Previous inverse
+estimates do not give a sharp bound there for fixed \(c\). We use that divisibility to make the error in
+counting by remainders vanish. Repeated sums then force gaps in
+the remaining cases; exact rational certificates verify the
+resulting bounds. This answers the lower-limit part of
+Matijasevick's Problem~9.3. The full set of
+subsequential limits is not determined in general.
+\end{abstract}
+\maketitle
+
+\section{Introduction and statement}
+For a set \(A\), let \(\Sigma(A)=\{\sum_{a\in S}a:S\subseteq A\}\)
+be the set of its subset sums. For integers
+\(E\ge0\) and \(n\ge1\), put
+\begin{equation}\label{e:def}
+ F(n,E)=\max\bigl\{\card A:A\subseteq[1,E]\cap\Z,\ n\notin\Sigma(A)\bigr\},
+ \qquad f_c(n)=F(n,\lfloor cn\rfloor).
+\end{equation}
+For each fixed \(c>0\), write \(B(c)=\liminf_{n\to\infty}f_c(n)/n\)
+for the lower asymptotic envelope of the maximal proportion \(f_c(n)/n\).
+Our main theorem gives an explicit formula for \(B(c)\).
+
+The original question of Erdős and Graham \cite[p.~59]{erdosgraham}
+uses a fixed integer \(k\) and the strict cutoff \(n/k\); the modern
+formulation \cite{bloom361} uses any fixed real \(c>0\) and the
+inclusive cutoff in \eqref{e:def}. At \(c=1/k\) the two counts differ
+by at most one and therefore have identical normalized limits.
+
+Write \(\snd(n)\) for the least positive integer that does not divide \(n\).
+
+\begin{theorem}\label{t:main}
+For \(0<c\leq 1/4\), the lower envelope is
+\begin{equation}\label{e:small}
+ B(c)=\max\left\{\frac{1}{m(m+1)},\,c-\frac1m\right\},
+ \qquad m=\lceil1/c\rceil .
+\end{equation}
+For \(1/4\le c\le 1/2\), its values are given in the first two columns of
+Table~\ref{tab:b}. On \(1/2\le c<1\) we have
+\(B(c)=B(1-c)+c-1/2\), and for \(c\ge1\) we have \(B(c)=c-1/2\).
+In particular the formulas determine
+\begin{equation}\label{e:answer}
+ \liminf_{n\to\infty} f_c(n)/n=B(c).
+\end{equation}
+Moreover, \(f_c(n)/n\to B(c)\) on every sequence \(n\to\infty\)
+with \(\snd(n)\to\infty\).
+\end{theorem}
+
+\smallskip
+\noindent\textbf{What was missing.}
+Simple constructions make large sets \(A\). The challenge is to
+rule out \emph{any} set exceeding the construction by a fixed
+positive fraction of \(n\) along integers divisible by more and
+more small integers. Matijasevick's earlier estimates
+use a small integer that does not divide \(n\); as the smallest
+such integer grows, the range of \(c\) they control shrinks
+\cite[Theorem~1.4]{matijasevick}. The construction gives a lower
+bound for all large \(n\); for the reverse inequality on the
+lower limit, one sequence such as \(n=j!\) is enough.
+
+\smallskip
+\noindent\textbf{What changes here.}
+We use the many divisors of \(n\) to our advantage. They make the
+error in a bound obtained by counting remainders vanish. Where
+that bound is still too weak, repeated sums tell us where elements
+must be absent. Together these restrictions give a sharp bound.
+The examples below show the construction and the remainder count.
+
+\begin{table}[ht]
+\centering
+\begin{tabular}{@{}lll@{}}
+\toprule
+Cap interval & \(B(c)\) & Generator parameter \(s\)\\
+\midrule
+\([1/4,79/280]\) & \(1/20\) & \(4\)\\
+\([79/280,2/7]\) & \(c-13/56\) & \(7\)\\
+\([2/7,921/3080]\) & \(3/56\) & \(7\)\\
+\([921/3080,3/10]\) & \(c-27/110\) & \(10\)\\
+\([3/10,67/220]\) & \(3/55\) & \(10\)\\
+\([67/220,1/3]\) & \(c-1/4\) & \(3\)\\
+\([1/3,23/60]\) & \(1/12\) & \(3\)\\
+\([23/60,2/5]\) & \(c-3/10\) & \(5\)\\
+\([2/5,59/140]\) & \(1/10\) & \(5\)\\
+\([59/140,3/7]\) & \(c-9/28\) & \(7\)\\
+\([3/7,37/84]\) & \(3/28\) & \(7\)\\
+\([37/84,1/2]\) & \(c-1/3\) & \(2\)\\
+\bottomrule
+\end{tabular}
+\caption{The lower envelope on the middle range. The last column
+gives the parameter for a matching construction: its starting
+integers lie strictly between \(n/(s+1)\) and \(n/s\). Adjacent formulas agree
+at their common endpoint.}
+\label{tab:b}
+\end{table}
+
+\noindent
+Combined with the upper limit in \cite{matijasevick}, the theorem
+gives both extreme points of the set of subsequential limits at
+every cap. It does not imply that all intermediate values occur,
+that there are finitely many of them, or that the normalized count
+has a limit at any given fixed least-nondivisor class beyond the
+known cases.
+
+\subsection*{The idea of the proof}
+
+It helps to see first what value the upper bound must match.
+
+\noindent\textbf{How to build a large set.}
+Take \(n=840\) and \(c=37/84\), so that the largest number
+we may put in \(A\) is \(370\). Start with the integers from
+\(106\) to \(119\). Can we add more elements to \(A\) without
+making it possible to sum to \(840\)? Yes: put all the sums
+of two or three of those starting numbers into \(A\) as well
+(allowing repetition when creating the new elements). The
+three parts of \(A\) are
+\[
+\begin{array}{c|ccc}
+ \text{number of starting terms} & 1 & 2 & 3\\ \hline
+ \text{resulting integers in }A & 106\text{--}119 & 212\text{--}238
+   & 318\text{--}357
+\end{array}
+\]
+All three fit below \(370\). Sums of four starting numbers are
+already at least \(424\), so they need not be included.
+Why is the enlarged \(A\) still safe? Take any sum of members
+of \(A\) and expand each member back into starting numbers.
+Every starting number lies strictly between \(105\) and \(120\).
+With at most seven terms the total is less than \(840\);
+with at least eight it is greater than \(840\).
+
+Now replace \(840\) by \(n\), and start with the integers
+strictly between \(n/8\) and \(n/7\). The three parts have
+widths \(n/56\), \(2n/56\), and \(3n/56\), up to bounded
+endpoint errors. Thus this construction gives \(3n/28+O(1)\)
+elements. It tells us how large \(A\) \emph{can} be; an upper
+bound must rule out larger sets of any shape.
+
+\medskip
+\noindent\textbf{How the forbidden sum gives an upper bound.}
+The upper-bound proof first shows that after discarding
+\(o(n)\) elements, we may forbid sums with repetition as well.
+We can then count in an additively closed set \(S\) that still
+misses \(n\). The benefit is easy to see in a second example.
+If \(7\in S\) and the smallest member with remainder \(6\)
+modulo \(7\) is \(13\), that remainder gives the column
+\(13,20,27,\ldots\). Up to \(22\) it contributes twice: once
+because \(13\le22\) and once because \(13\le22-7\).
+It contributes no third time because \(13>22-14\).
+
+In general choose a positive \(a\in S\). Let \(R_a(T)\) be
+the set of remainders modulo \(a\) whose columns have
+started by \(T\). Summing the columns gives
+\(\card{S\cap[0,E]}=\sum_{j\ge0}\card{R_a(E-ja)}\).
+These are \emph{counting layers}, not the three intervals
+used to build \(A\). The layers cannot all grow independently.
+For example, if \(n=50\), then \(13\) and \(16\) cannot both
+be in \(S\), since \(13+16+3\cdot7=50\).
+
+Here is the same restriction without the example's numbers.
+If representatives at thresholds \(E\) and \(E-a\) sum to
+the same remainder as \(n\), their sum is at most
+\(2E-a<n+a\) for \(E=\lfloor37n/84\rfloor\). It can therefore
+be completed to \(n\) by copies of \(a\). So the two sets
+\(R_a(E)\) and \(n-R_a(E-a)\) are disjoint modulo \(a\).
+There are only \(a\) remainders to share:
+\begin{equation}\label{e:roadmap-pair}
+ |R_a(E)|+|R_a(E-a)|\le a
+ \qquad (a\le E).
+\end{equation}
+
+\medskip
+\noindent\textbf{Why the exact upper bound takes more work.}
+Two layers do not account for the whole count. For more
+layers, Kneser's theorem gives a correction for periodicity.
+Write \(d\) for the spacing of the periodic class containing zero.
+If \(d\) divided \(n\), that class would contain the forbidden target.
+Thus \(d\) must grow when \(n\) is divisible by more and more small
+integers. There are \(a/d\) residues in that class, so with a fixed
+number of terms the corresponding error, divided by \(n\), vanishes. This is why such highly divisible \(n\), which
+are difficult for upper bounds based on a small nondivisor,
+are useful here. A bound on this subsequence suffices to bound
+the overall lower limit from above.
+
+It remains to find the sharp bound. Raising the cutoff by
+one allows at most one extra element. At a join between a
+constant piece and a piece of slope one, an upper bound at the
+join propagates to the left by monotonicity and to the right
+by this unit-increment bound. Some cases
+need more than remainder counts. In the dense case near
+equality at \(37/84\), repeated sums force the set into four
+narrow intervals; sums formed from different intervals then
+constrain their total width (Section~\ref{s:roadmap-dense}).
+The four-interval equality example is a different shape from our
+first example: it starts with the integers between \(n/10\) and
+\(n/9\), then keeps three full bands and part of a fourth. Both
+shapes achieve the same limiting density \(3/28\).
+Exact rational certificates verify the inequalities on the
+remaining parameter ranges.
+
+\subsection*{Relation to earlier work}
+Several distinct statements about this problem are known. Alon
+\cite[Corollary~2.6]{alon} proved
+\(F(2N,N)=(1/3+o(1))N\). Principia Math \cite{principiaIrregular}
+gave a proof of nonconvergence for \(0<c<1\) and the exact formula
+\(f_c(n)=\lfloor cn\rfloor-\lceil n/2\rceil\) for \(c\ge1\), as well
+as a separate arithmetic-subsequence refinement
+\cite{principiaInverse}; its case \(s=1\) already gives the upper
+limit. Beyer de Ryke \cite{beyer} described additional parity and
+arithmetic-subsequence results in a July 2026 manuscript. In particular the assertion of
+nonconvergence alone does not determine the lower limit.
+Matijasevick \cite[Theorem~1.4]{matijasevick} proved that
+\(\limsup f_c(n)/n=c/2\) for \(0<c<1\), and determined the limit
+\[
+ \max\{c/q,\ c-1/2+(1-c)/q\}
+\]
+along \(\snd(n)=q\) when \(2^{q-2}\min(c,1-c)\le1\).
+At \(c=1/2\) his Corollary~1.6 gives the entire limit set
+\(\{1/6,1/4\}\). His Problem~9.3 then asks separately for the
+unrestricted lower limit and the whole set of limit points for the
+other caps. The present theorem answers the former question.
+The exact extremal results of Conlon, Fox and Pham \cite{cfp} for
+larger targets concern a different regime and do not give the fixed
+linear ratios considered here. The elementary single-interval and
+residue-class constructions in the original discussion
+\cite{forum361} already imply the lower-bound expression for small
+\(c\), as noted by Matijasevick \cite[Remark~5.4]{matijasevick}.
+What is required here is a matching upper bound and, for several
+intermediate caps, the use of multiple sum bands.
+
+\section{Reduction to a Frobenius target}\label{s:transfer}
+A numerical semigroup is an additively closed subset of
+\(\Z_{\ge0}\) containing zero and having finite complement. Let
+\(G(n,E)\) be the maximum of \(\card{S\cap[1,E]}\) over semigroups
+whose largest missing integer (Frobenius number) is \(n\).
+
+\begin{lemma}[Uniform comparison]\label{l:transfer}
+Let \(r_3(n)\) be the largest size of a subset of \([1,n]\) with
+no nontrivial three-term progression. Uniformly for \(0\le E<n\),
+\begin{equation}\label{e:gap}
+ 0\le F(n,E)-G(n,E)\ll n^{1/3}r_3(n)^{2/3}=o(n).
+\end{equation}
+\end{lemma}
+\begin{proof}
+The inequality \(G\le F\) follows from closure. For the other
+direction, take an extremal set \(A\), fix \(0<\delta\le1\), and put
+\(H=\lceil1/\delta\rceil+1\).
+Let \(U\subseteq A\) consist of points that are midpoints of fewer
+than \(H\) pairs of different elements of \(A\).
+The number of progressions internal to \(U\) is at most \(H\card U\).
+Randomly retain each point with probability \(p=(2H)^{-1/2}\) and
+delete one point from each retained progression. The expected
+remaining size is at least \(p\card U-p^3H\card U=p\card U/2\).
+It follows that \(\card U\le2\sqrt{2H}\,r_3(n)\).
+
+Delete \(U\) and all integers at most \(\delta n\) from \(A\), obtaining
+\(A'\). A repeated sum of elements of \(A'\) equalling \(n\) has fewer
+than \(H\) terms. Replace two copies of a repeated value \(g\) by an
+unequal midpoint pair from \(A\), disjoint from all values currently
+in the sum. For each fixed \(g\) its midpoint pairs are disjoint,
+so the fewer than \(H\) current values cannot obstruct all \(H\)
+available pairs. Each replacement reduces excess multiplicity and
+introduces no repeated value; every remaining repeated value is
+still from \(A'\). Thus a repeated sum equalling \(n\) would yield a
+distinct-summand representation in \(A\), a contradiction.
+The semigroup generated by \(A'\), with all integers \(>n\) adjoined,
+has Frobenius number \(n\). Choosing
+\(\delta=(r_3(n)/n)^{2/3}\) gives \eqref{e:gap} by Roth's theorem
+\cite{roth}. The replacement step is the midpoint method used
+by Alon and Matijasevick \cite[Proposition~2.5]{alon}
+\cite[Lemma~2.2]{matijasevick}; the deletion above makes the error
+uniform in \(E\).
+\end{proof}
+
+\begin{lemma}[Complement identity]\label{l:reflect}
+For \(\lceil n/2\rceil\le E<n\), put
+\(D=n-E-1\) and \(P=E-\lfloor n/2\rfloor\). Then
+\begin{equation}\label{e:reflect}
+ G(n,E)=P+G(n,D).
+\end{equation}
+In particular, uniformly in \(0<c<1\),
+\begin{equation}\label{e:reflect2}
+ \frac{f_c(n)}n-\frac{f_{1-c}(n)}n=c-\frac12+o(1).
+\end{equation}
+\end{lemma}
+\begin{proof}
+In \([1,E]\), the unpaired lower integers are \([1,D]\);
+all remaining noncentral integers occur in \(P\) disjoint pairs
+\(\{y,n-y\}\), with \(y<n/2\). A semigroup omitting \(n\) contains at
+most one of each and cannot contain the even midpoint. This gives the
+upper bound. For attainment take a semigroup maximizing \(G(n,D)\).
+Keep its lower points and, from every pair, keep \(y\) if \(y\)
+belongs to this semigroup and \(n-y\) otherwise. A repeated sum with
+two upper points exceeds \(n\); one with exactly one upper point
+would have to represent the absent \(y\) by lower points from the
+semigroup; and with no upper point it is forbidden by closure.
+Adjoining all integers \(>n\) to the generated semigroup gives the
+lower bound. Apply \eqref{e:gap} and note that
+\(n-\lfloor cn\rfloor-1\) differs from \(\lfloor(1-c)n\rfloor\)
+by at most one. If the larger cap is still below \(\lceil n/2\rceil\),
+both rounded caps are the same and the claimed error is immediate.
+\end{proof}
+
+\section{Construction and interpolation}\label{s:interp}
+For \(s\ge2\) let \(S_s(n)\) be generated by the integer interval
+\(I_s(n)=(n/(s+1),n/s)\cap\Z\), together with all integers \(>n\).
+At most \(s\) generators sum to less than \(n\); at least \(s+1\)
+sum to more. For sufficiently large \(n\), \(I_s(n)\) is nonempty.
+Its \(j\)-fold sum fills a consecutive integer interval with scaled
+endpoints \(j/(s+1)+O_s(n^{-1})\) and \(j/s+O_s(n^{-1})\).
+These intervals are disjoint below \(1/2\).
+Thus for every fixed \(0<c\le1/2\) this gives
+\begin{equation}\label{e:bands}
+ G(n,\lfloor cn\rfloor)/n\ \ge\
+ b_s(c)-O_s(n^{-1}),\qquad
+ b_s(c)=\sum_{1\le j\le \lfloor c(s+1)\rfloor}
+        \pplus{\min(c,j/s)-j/(s+1)} .
+\end{equation}
+For \(1/m\le c\le1/(m-1)\), the choices \(s=m,m-1\) prove the
+lower bound \eqref{e:small}. For the entries of Table~\ref{tab:b},
+direct substitution of its \(s\) into \eqref{e:bands} proves the
+listed lower bounds, including their common endpoints. For example,
+on \([59/140,3/7]\) the first and second bands for \(s=7\) have total
+width \(3/56\), and the third gives \(c-3/8\), hence the rate
+\(c-9/28\). On \([3/7,37/84]\) all three bands are present and their
+total width is \(3/28\). No optimization over other generators is
+needed for the proof.
+
+For fixed \(n\), increasing the integer cutoff by \(k\) increases
+either \(G(n,E)\) or \(F(n,E)\) by a number in \([0,k]\). Consequently
+an upper bound \(B_0+o(1)\) for the normalized count at \(c_0\)
+extends to \(B_0+o(1)\) on the left and
+\(B_0+(c-c_0)+o(1)\) on the right. It is enough to prove upper
+bounds at
+\begin{align}
+ c_m&=\frac{m+2}{m(m+1)},\quad B_m=\frac1{m(m+1)}
+      &&(m\ge5),\label{e:cm}\\
+ (c_0,\lambda)&\in
+ \left\{\begin{gathered}
+ (79/280,1/20),\ (921/3080,3/56),\ (67/220,3/55),\\
+ (23/60,1/12),\ (59/140,1/10),\ (37/84,3/28)
+ \end{gathered}\right\}.
+ \label{e:joins}
+\end{align}
+The cap \(1/4\) is the common endpoint of the \(m=5\) construction
+and the first row of the table. This reduction uses only
+monotonicity and the unit cost of widening the interval, not
+any continuity assumption on a limiting extremal function.
+
+
+\section{Apéry inequalities}\label{s:apery}
+For a semigroup \(S\) of Frobenius number \(n\), let \(a\) be its
+least positive element. For any positive \(b\in S\), let
+\(w_r^{(b)}=\min(S\cap(r+b\Z))\) for \(r\in\Z/b\Z\), and set
+\(R_b(T)=\{r:w_r^{(b)}\le T\}\). A negative threshold has empty
+sublevel set. The least representative in the target class is
+\(w_{n\bmod b}^{(b)}=n+b\): a smaller representative in that class
+would allow padding up to \(n\), whereas \(n+b\) belongs to \(S\).
+The exact count through \(E\), including zero, is
+\begin{equation}\label{e:level}
+ \card{S\cap[0,E]}=\sum_{j\ge0}\card{R_b(E-jb)}.
+\end{equation}
+Write \(q=\snd(n)\) and \(d_b=\min\{d:d\mid b,\ d\nmid n\}\).
+This minimum exists since \(b\nmid n\), and \(d_b\ge q\).
+
+\begin{lemma}[Window and sublevel inequalities]\label{l:window}
+If \(T_1,\ldots,T_h\) are nonnegative integer thresholds with
+\(\sum_i T_i<n+b\), where \(h\ge2\), then
+\begin{equation}\label{e:window}
+ \sum_i\card{R_b(T_i)}\le b+(h-2)b/d_b .
+\end{equation}
+If additionally \(\sum_iT_i\le U<n+b\), then
+\begin{equation}\label{e:sublevel}
+ \sum_i\card{R_b(T_i)}
+ \le \card{R_b(U)}+(h-1)b/d_b .
+\end{equation}
+\end{lemma}
+\begin{proof}
+The sum \(X\) of the indicated sublevel sets in \(\Z/b\Z\)
+contains zero and omits the class of \(n\): representatives with
+that sum would have an ordinary sum less than \(n+b\) in the
+target residue and could be padded by copies of \(b\) to give \(n\).
+Its stabilizer \(H\) is contained in \(X\), since \(0\in X\).
+The index of \(H\) therefore does not divide \(n\), and
+\(\card H\le b/d_b\). The entire target coset is absent.
+Kneser's addition theorem \cite{kneser} gives
+\(\card X\ge\sum_i\card{R_b(T_i)}-(h-1)\card H\).
+For completeness, one may pass to the quotient by \(H\) and
+iterate the two-set inequality; a period of a partial sum would
+also be a period of the full sum. Now use \(\card X\le b-\card H\)
+for \eqref{e:window} and \(X\subseteq R_b(U)\) for
+\eqref{e:sublevel}, the latter by addition of the representatives.
+\end{proof}
+
+For \(a/n\) bounded away from zero the number of relevant layers
+is bounded. At a non-strict limiting budget, reduce the
+nonnegative integer thresholds just enough to satisfy the
+finite budget: \(\sum_i T_i\le n+b-1\) in \eqref{e:window}, and
+\(\sum_i T_i\le \min(U,n+b-1)\) when also imposing the sublevel
+budget. The total reduction is \(O(1)\) for rounding alone,
+and \(o(n)\) if the budget is known only at a limiting parameter.
+Lowering a threshold by \(D\) removes at most \(D\) residues,
+as the least representatives are distinct integers. Thus this
+adjustment does not change the limiting inequalities. The
+Kneser error also vanishes after normalization along \(q\to\infty\)
+for bounded fold counts and bounded \(b/n\).
+
+\begin{lemma}[An area bound at small multiplicity]\label{l:rank}
+For \(0<c\le1/2\),
+\begin{equation}\label{e:rank}
+ \frac{\card{S\cap[1,\lfloor cn\rfloor]}}n
+ \le \frac{c^2}{2}+\frac{c-c^2/2}{d_a}
+       +\frac{3a}{8n}+O(n^{-1}) .
+\end{equation}
+Also, for any integer \(T\ge2\) with \(Tc/2\le1\), the first two
+terms on the right can be replaced by
+\((c/T)(1+(T-2)/d_a)\).
+\end{lemma}
+\begin{proof}
+Put \(p_r=\min(1,w_r^{(a)}/n)\). This is a subadditive function on
+\(\Z/a\Z\) with \(p_0=0\) and \(p_{n\bmod a}=1\).
+Sort its values as \(b_0\le\cdots\le b_{a-1}\) and let \(h=a/d_a\).
+Two sublevels of total height below 1 have a sumset containing zero
+but omitting the target; its stabilizer has order at most \(h\).
+Kneser hence gives \(b_{i+j-(h-1)}\le b_i+b_j\) whenever the
+index is in range. If the right side is at least 1 this is immediate.
+Put \(U_j=b_{j+h-1}\) for \(1\le j\le M=a-h\). This sequence is
+subadditive on positive indices of sum at most \(M\), and \(U_M=1\).
+
+We use the following elementary prefix inequality for a
+nonnegative subadditive sequence of length \(M\):
+\begin{equation}\label{e:prefix}
+ \sum_{i=1}^k U_i\ \ge \frac{k(k+1)}{2M}\,U_M,\qquad 1\le k\le M .
+\end{equation}
+To see it, put \(V=\sum_{i\le k}U_i\), \(D=k(k+1)\), and
+inductively show \(U_t\le2tV/D\) for \(t\ge k\).
+At \(t=k\) pair \(i\) with \(k-i\). For \(t\ge2k\),
+use \(U_i+U_{t-i}\ge U_t\) for \(1\le i\le k\) and apply
+induction to \(U_{t-i}\).
+For \(k<t<2k\), set \(\ell=t-k-1\). Use induction for
+\(1\le i\le\ell\), and pair \(i\) with \(t-i\) in
+\([\ell+1,k]\). This gives
+\[
+  \left(1+\frac{2\ell t-\ell(\ell+1)}D\right)V
+     \ge\frac{k+\ell}{2}U_t;
+\]
+the coefficient on the left equals \((k+\ell)t/D\).
+This proves \eqref{e:prefix}.
+The first \(h\) sorted values contribute at most \(hc/a\) to
+\(\Phi=a^{-1}\sum_r(c-p_r)_+\). The rest, by \eqref{e:prefix},
+contribute at most \(a^{-1}\max_k(kc-k(k+1)/(2M))\).
+Maximizing the weaker real quadratic \(kc-k^2/(2M)\) gives
+\(\Phi\le c^2/2+(c-c^2/2)/d_a\).
+
+To convert area to count, the real progression length for an
+active residue at \(E=\lfloor cn\rfloor\) is \((E-w_r^{(a)})/a\).
+The upward corrections are distinct elements of
+\(\{1,1-1/a,\ldots,1/a\}\). The active residues are disjoint from
+their reflection in \(n\bmod a\), since \(2E\le n\); hence at
+most \(a/2\) are active. Summing the largest \(a/2\) corrections
+costs at most \(3a/8+O(1)\). The real lengths sum to at most
+\(n\Phi\), proving \eqref{e:rank}.
+
+For the alternative bound, average \eqref{e:window} in units of
+\(n\) over \(T\) thresholds with sum \(Tc/2\le1\), whose combined
+marginal intensity is \(T\,dt/c\) on \([0,c]\). Use pairs
+\((X,c-X)\) for \(X\) uniform on \([0,c]\); if \(T\) is odd,
+replace one pair and one coordinate by
+\((Y,c/2+Y,c-2Y)\) with \(Y\) uniform on \([0,c/2]\).
+The triple has sum \(3c/2\); its first two coordinates jointly
+contribute density \(2/c\), and its third density \(1/c\).
+Thus the desired area is at most
+\((c/T)(1+(T-2)/d_a)\). Use the same rounding bound.
+\end{proof}
+
+\begin{lemma}[Balanced layer budget]\label{l:balanced}
+Suppose \(c/(L+1)\le\alpha=a/n\le c/L\), \(L\ge2\), and
+\(Tc/2<1\). Put \(J=\lfloor T(L-1)/2\rfloor\).
+For each fixed \(c,L,T\),
+\begin{equation}\label{e:balanced}
+ \frac{\card{S\cap[1,\lfloor cn\rfloor]}}n
+ \le \frac{\alpha L}{T}
+       +\pplus{c-\frac{1+(J+1)\alpha}{T}}
+       +O_{c,L,T}(1/d_a+1/n).
+\end{equation}
+\end{lemma}
+\begin{proof}
+Use a random \(T\)-tuple of indices from \(\{0,\ldots,L-1\}\)
+with uniform marginals and total at least \(J\).
+Pairs \((u,L-1-u)\) suffice in even arity. For an odd arity use
+one triple. If \(L=2r+1\), choose \(u\) uniformly, set
+\(v=u+r\bmod L\), \(w=3r-u-v\). Here \(w\) is a permutation:
+its values on \(u\le r\) are even, and on \(u>r\) odd.
+If \(L=2r\), use \(v=u+r\bmod L\) and
+\(w=3r-2-u-v\) for \(u<r\), \(w=3r-1-u-v\) otherwise.
+Again \(w\) is a permutation and the sum is at least
+\(\lfloor3(L-1)/2\rfloor\).
+
+Truncate the cap to
+\(E'=\min(\lfloor cn\rfloor,\lfloor(n+(J+1)a-1)/T\rfloor)\).
+All first \(L\) thresholds at this cap are nonnegative for large \(n\):
+\(\alpha[T(L-1)-(J+1)]\le cT/2<1\).
+The total of the thresholds in each tuple is strictly below \(n+a\).
+Use \eqref{e:window}, average, count with \eqref{e:level},
+and add back at most \(\lfloor cn\rfloor-E'\) points.
+Any extra terminal layer has only the zero residue. This yields
+\eqref{e:balanced}.
+\end{proof}
+
+\begin{lemma}[Repeated sums and endpoint bounds]\label{l:lev}
+Let \(A\subseteq[u,v]\cap\Z\) be nonempty and let \(k\ge3\).
+If the repeated sumset \(kA\) omits an integer \(t\), then
+\begin{equation}\label{e:endpoint}
+ \card A\le\max(t/k-u,\ v-t/k)+O_k(1).
+\end{equation}
+More generally, set \(s=\min A\), \(g=\gcd(A-s)\), and
+\(D=(\max A-s)/g\). In the nontrivial case \(D\ge\card A\),
+put \(\kappa=\lfloor(D-1)/(\card A-2)\rfloor\) when
+\(\card A\ge3\). For \(k>2\kappa\), the progression of difference
+\(g\) between \(ks+gJ\) and \(k\max A-gJ\), with
+\(J=\kappa(2D-2-(\kappa+1)(\card A-2))\), is contained in \(kA\).
+\end{lemma}
+\begin{proof}
+The progression statement is Lev's interval theorem
+\cite{lev1997,lev2010}, applied after subtracting \(s\) and dividing
+by \(g\). The consecutive-span case is immediate. To see
+\eqref{e:endpoint}, let \(u'=\min A,v'=\max A\) and
+\(H=v'-u'+1-\card A\). If \(\card A\) exceeds the right-hand
+maximum by a sufficiently large constant, the same holds with
+\(u',v'\), and \(H\) is strictly less than both
+\(t/k-u'\) and \(v'-t/k\) up to that constant. In particular \(A\)
+occupies more than half its span, so \(g=\kappa=1\)
+unless its span is already full. Lev's losses are \(2H+O(1)\)
+and \(t\) lies in the resulting interval, a contradiction.
+The cases with bounded cardinality are absorbed by \(O_k(1)\).
+\end{proof}
+
+Several arguments use \eqref{e:endpoint} with \(t=n-ja\), or
+with \(t=n-jb\) for a selected \(b\in S\); such a target
+cannot lie in a repeated sumset of members of \(S\).
+When \(t\le0\), the bound with \(v-t/k\) is a trivial interval
+capacity bound. If a selected \(b\) satisfies
+\(\lfloor(n+b-1)/k\rfloor<a+b\), the positive elements up to
+that cutoff are injective modulo \(b\); applying
+\eqref{e:window} to \(k\) copies immediately bounds their number
+by \(b/k+O_k(b/d_b+1)\). This observation produces physical
+intervals that must be empty in a putative counterexample,
+including for moduli other than the multiplicity.
+
+\section{The unbounded family of crossing caps}\label{s:small}
+Let \(m\ge7\), \(\lambda=1/[m(m+1)]\) and \(c=c_m=(m+2)\lambda\).
+By Lemma~\ref{l:rank}, the bound \(\lambda+o(1)\) holds when
+\(\alpha=a/n\) is below a sufficiently small fixed positive
+constant depending on \(m\): indeed \(c^2/2<\lambda\).
+It remains to handle finitely many ordinary layers for each \(m\).
+
+For \(c/(L+1)\le\alpha\le c/L\), \(L\ge2\), consider first
+\(\alpha\le1/(mL)\) and use \(T=m+1\) in \eqref{e:balanced}.
+If the positive part is zero, \(\alpha L/T\le\lambda\).
+Otherwise \(J+1-L\ge L+1\), since \(J\ge4(L-1)\), and the main
+term is at most \(c-(1+c)/(m+1)\le c-1/m=\lambda\).
+For \(\alpha\ge1/(mL)\), take \(T=m+2\).
+Without truncation the main term is at most \(c/T=\lambda\).
+With truncation, \(J+1-L\ge2L\) when \(m\ge8\), or when \(m=7\)
+and \(L\ge3\). Then the bound is
+\(c-(1+2/m)/(m+2)=\lambda\).
+The condition \(Tc/2<1\) holds in both uses.
+The one remaining pair \(m=7,L=2\) is covered by the finite
+row proof in the supplement, \textsf{S1}.
+
+For \(c/2\le\alpha\le1/(m+1)\), truncate at
+\(E'=\min(\lfloor cn\rfloor,\lfloor(n+a-1)/m\rfloor)\).
+Since \(E'\le2a\), all positive retained elements are injective
+modulo \(a\) apart from at most one endpoint collision.
+Apply \eqref{e:window} to \(m\) copies and pay the truncation.
+The bound becomes
+\[
+ \alpha/m+\pplus{c-(1+\alpha)/m}+o(1)
+ =\max(\alpha/m,c-1/m)+o(1)\le\lambda+o(1).
+\]
+For \(\alpha\ge1/(m+1)\) apply \eqref{e:endpoint} to \(m\)
+summands at target \(n\); the resulting bound is
+\(\max(1/m-\alpha,c-1/m)+o(1)\le\lambda+o(1)\).
+If \(a>\lfloor cn\rfloor\), the capped set is empty.
+This proves \eqref{e:cm} for all \(m\ge7\).
+The \(m=6,5\) arguments are finite partitions of the layer
+ranges; \textsf{S2} and \textsf{S3} of the supplement give their
+complete weighted rows and the remaining structural cases.
+
+
+\section{The six interior crossing bounds}\label{s:verification}
+
+\subsection{How the finite certificates encode the upper bound}
+Fix one of the pairs \((c_0,\lambda)\) from \eqref{e:joins}.
+Measure positions and counts in units of \(\lambda n\), so the
+target and cutoff become \(N=1/\lambda\) and \(C=c_0/\lambda\).
+Write \(\beta=a/(\lambda n)\). The normalized upper bound to
+prove for the semigroup count is \(1+o(1)\) when \(\snd(n)\to\infty\).
+By the area or pair-and-triple version of Lemma~\ref{l:rank}, each
+crossing has an explicit small-\(\beta\) range in which this
+already holds. At the other end the single-layer endpoint rule
+or a short proof with true moduli handles all larger \(\beta\).
+The bounded range left over is partitioned by layer number and
+rational cells. The exact supplementary proofs of these
+partitions are \textsf{S4}--\textsf{S9}; the method and one of
+the extremal cells are detailed below.
+
+For ordinary layers let
+\(z_i=\card{R_a(\lfloor c_0n\rfloor-ia)}/(\lambda n)\).
+On the \(L\)-layer range \(C/(L+1)\le\beta\le C/L\), the mass is
+\(\sum_{0\le i<L}z_i+o(1)\). Along any sequence of counterexamples
+with a fixed positive excess, all bounded parameters and values
+from a fixed finite list of normalized prefixes have a convergent
+subsequence. From now on a row in these limiting variables is
+stated without its vanishing error.
+By \eqref{e:window},
+\begin{equation}\label{e:row}
+ hC-\beta\sum_{j=1}^h i_j\le N+\beta
+ \quad\Longrightarrow\quad
+ \sum_{j=1}^{h}z_{i_j}\le\beta .
+\end{equation}
+It is valid throughout a cell whenever it is valid at the left
+endpoint; the same calculation at the left endpoint handles
+\eqref{e:sublevel}, with its particular target sublevel.
+One also has \(0\le z_i\le\beta\), monotonicity and
+\(z_i\le(C-(i+1)\beta)_+\) for a threshold including a positive
+part. By \eqref{e:endpoint}, the additional bound for an ordinary
+layer and \(k\ge3,j\ge0\) is
+\begin{equation}\label{e:row-shift}
+ z_i\le
+ \max\{(N-j\beta)/k-\beta,\ C-i\beta-(N-j\beta)/k\}.
+\end{equation}
+Here \(j\) copies of the selected \(a\) shift the repeated-sum
+target. A particular affine branch of the maximum is valid
+throughout a cell if it dominates at both endpoints.
+For example, for \(c_0=23/60\) one has \(N=12,C=23/5\).
+In the six-layer upper tail \(16/21\le\beta\le C/6\), use
+\[
+ \tfrac14(2,0,0,0,2)+
+ \tfrac12(1,1,0,1,1)+
+ \tfrac12(0,1,2,1,0)
+\]
+as nonnegative weights on three valid rows from \eqref{e:row}.
+The coefficient at each of the first five indices is one, so
+they cost at most \(5\beta/4\). The earliest sixth level has
+physical width \(C-6\beta\), giving total at most
+\(C-19\beta/4<1\). This illustrates an ordinary weighted
+certificate without any optimization oracle.
+
+Two refinements are needed in the exceptional cells. First, use
+virtual thresholds \(t_i=C-i\beta/Q\) with integral \(Q>1\).
+For fixed phase \(u\bmod Q\) and \(0\le d\le Q\), the slices
+\((t_{i+d},t_i]\) for \(i\equiv u\pmod Q\) have the same residue
+arc modulo \(a\), after translation by multiples of \(a\).
+Each residue has only one minimum. The sum of the cardinalities
+of the corresponding differences is therefore at most
+\(d\beta/Q\). Moreover, translating all points of these slices
+back to the highest relevant slice preserves membership, hence
+permits subtracting any rigorously established missing positions
+in that slice, including parity-specific absences. This goes
+beyond bounding the differences independently.
+
+Second, use several \emph{actual selected moduli} in the same
+system. Set \(F_S(t)=\card{S\cap[1,\lambda nt]}/(\lambda n)\)
+in limiting notation, and suppose a selected modulus is only
+known to have normalized size in \([l,r]\).
+Subtraction of its translate is exact up to one point:
+\begin{equation}\label{e:prefix-mod}
+ F_S(t)-F_S(t-l)\ \le\ \frac{\card{R_b(\lambda nt)}}{\lambda n}\
+ \le\ F_S(t)-F_S(t-r).
+\end{equation}
+In finite integer counts, write \(U(T)=\card{S\cap[0,T]}\),
+with the interval empty for \(T<0\). Then
+\(\card{R_b(T)}=U(T)-U(T-b)\): the nonminimal representatives are
+precisely the translates by \(b\) of earlier members. Passing
+from \(U\) to the normalized \(F_S\) changes the count by at most
+\(O(1/n)\), and monotonicity gives the stated directions. Use the left-hand
+difference in a sum of thresholds of total at most \(N+l\), and
+use \(r\) for the right-hand window budget. Use both sides
+for monotonicity checks. This system couples all selected moduli
+to the \emph{same} physical prefix, and can rule out a choice
+of \(a\) and an early maximum \(M\) jointly. Other valid rows use
+reflection about a target shifted by an actual selected anchor,
+monotonicity under translating by a selected element, and
+\(\card{U+V}\ge\card U+\card V-1\) for finite nonempty integer sets.
+
+A final certificate does not accept a floating-point optimum.
+On a fixed cell, each generated row has an integer or rational
+coefficient vector and rational right-hand endpoint data.
+Each admissibility predicate, affine endpoint bound, and
+rectangle exclusion is checked over its entire closed cell.
+Nonnegative rational weights combine the rows. If the combination
+falls short of the objective on a coordinate, pay that shortfall
+using a rigorous upper coordinate bound; negative spill on any
+other coordinate is paid in the same way. For affine bounds,
+verify the maximum at both parameter endpoints. In the
+physical-prefix case, \(0\le F_S(t)\le C\) suffices for this
+last payment. A certificate of infeasibility likewise requires
+a rational nonnegative combination whose paid right side is
+strictly negative. Approximate linear programming is used
+only to propose rows and dual weights. The case-specific
+coverage and replay addresses are in Appendix~\ref{app:verify}
+and the accompanying reproducibility packet.
+
+\subsection{A dense equality neighborhood at the last crossing}\label{s:roadmap-dense}
+This proof is included to illustrate why a finite grid alone
+need not certify neighborhoods attaining equality. Put
+\((c_0,\lambda)=(37/84,3/28)\), so \(C=37/9,N=28/3\).
+In the four-layer range, let \(P\) consist of the selected
+positive integers up to \(E-3a\); write \(w,M\) for its scaled
+mass and maximum. In the last four rational cells of the
+supplementary proof the early span \(M-\beta\) is strictly
+less than \(2w\), so \(P\) has difference gcd one and Lev
+parameter one. Also \(97/105\le\beta\le17/18,\ M\le22/21\).
+These conditions are needed only on the residual cells, not on
+the full four-layer range.
+
+Set \(\Delta=M-\beta-w\). The consecutive interval of \(jP\)
+reaches from \(j\beta+2\Delta\) to \(jM-2\Delta\), up to
+integer-endpoint errors, for every \(j\ge3\). The \(9P\)
+left end lies below \(N\), and the \(10P\) right end above it:
+one may use \(9\beta+2\Delta\le7(17/18)+2(22/21)<N\) and
+\(10M-2\Delta=8M+2(\beta+w)\ge10>N\), using \(w\ge1-\beta\).
+Thus omission of the target gives
+\begin{equation}\label{e:9-10}
+ 9M-2\Delta\le N\le10\beta+2\Delta .
+\end{equation}
+Write \(\beta_*=N/10,\ M_*=N/9,\ w_*=M_*-\beta_*=14/135\)
+and put
+\[
+ u=\beta+\Delta/2-\beta_*,\qquad
+ v=M_*-(M-\Delta/2),\qquad \varepsilon=u+v=w_*-w.
+\]
+By \eqref{e:9-10}, \(u\ge3\Delta/10,\ v\ge5\Delta/18\).
+We prove the desired upper bound when \(\varepsilon\le1/110\);
+the complementary half is handled by the finite certificates,
+not by a continuity assertion.
+
+From \(jP+b\) with \(j=8,7,6\), any selected point \(b\) avoids
+the interior of \([N-jM+2\Delta,N-j\beta-2\Delta]\).
+The first missing interval straddles \(C-3\beta\):
+its left end is \(<1.15<C-3\beta\) in this neighborhood,
+and \(N-C-5\beta-2\Delta>0\) gives the other inequality.
+Thus, up to endpoint errors, the whole capped set is in four bands
+\begin{equation}\label{e:four-bands}
+ [\beta,M],\quad
+ [N-8\beta-2\Delta,N-7M+2\Delta],\quad
+ [N-7\beta-2\Delta,N-6M+2\Delta],\quad
+ [N-6\beta-2\Delta,C].
+\end{equation}
+Their nominal positions at \(\varepsilon=0\) are
+\([j\beta_*,jM_*]\) for \(j=1,2,3\) and \([4\beta_*,C]\);
+the endpoint displacements here are less than \(0.11\), so they
+are in the indicated order. Their total width is
+\(1+20u+12v-6\Delta\le1+20\varepsilon\).
+On the excess branch the sum of unused widths, including end
+gaps, is at most \(20\varepsilon\).
+
+Let \(A_j\) be the selected points in band \(j\) and \(D_j\)
+the internal hole mass in their actual span. Then
+\(D_1=\Delta\le45\varepsilon/26\), and
+\(\sum_j D_j\le20\varepsilon\). The second and third bands
+contain \(jP\), and the fourth its capped part. The consecutive
+cores of these sets have edge loss \(2\Delta\); for \(2P\) this
+follows by elementary reflection pairing. For \(j=2,3\), use
+\(P+(j-1)a\) and \(P+(j-1)\max P\) at the two fringes.
+The preimages of the two edge windows in \(P\) are disjoint,
+since \(4\Delta<M-\beta\). Hence the total of their missing
+points is at most \(\Delta\). In particular the masses in the
+second and third bands are at least \(2w+\Delta,3w+2\Delta\).
+The fourth has a core of length at least
+\(\min(C-4\beta-2\Delta,4(M-\beta)-4\Delta)\).
+Thus \(w>0.094\), and every other band has mass \(>0.189\).
+Between the anchors \(j\beta,jM\) all internal gaps have length
+at most \(2\Delta\); the lower and upper band extensions have
+widths at most \(10u\) and \(9v\), or the cap extension
+\((C-4M)_+\le4\varepsilon\). Therefore the largest gap in
+any actual band is at most \(10\varepsilon+o(1)\).
+
+Let \([L_j,R_j]\) be the interval with length equal to the mass
+of \(A_j\), centered in that set's actual span.
+Consider sumsets with multiplicity vectors
+\[
+ (1,1,2,0),\qquad (2,2,1,0),\qquad (1,1,1,1).
+\]
+In each vector first add the two slots having the smallest holes.
+Two integer sets with holes \(D,D'\) contain a sum interval
+obtained by trimming \(D+D'\) from each end of the sum of their
+spans, as long as the smaller span is longer than that trim:
+each interior point has a reflection-pair representation after
+the at most \(D+D'\) missing positions are paid.
+Both chosen holes are at most \(10\varepsilon\), and their sum
+is less than \(0.107\): compare with one \(A_1\) and the
+smallest of the other available bands in each vector, or with
+two \(A_1\)'s in the second vector.
+Every mass exceeds \(10\varepsilon\), so the smaller-span
+condition holds. The length of the seed exceeds \(0.156\) in
+all cases: for distinct bands it is at least
+\(0.094+0.189-0.107\); for two copies of \(A_1\) it is at least
+\(2w-2\Delta\); for another repetition the mass bound is stronger.
+Thus adding the remaining sets by translating the interval
+does not create a gap. By choosing the two smallest holes,
+their sum is at most half the total over the used slots, so
+the resulting interval covers at least the sum of the centered
+intervals.
+
+The first two constructed intervals start strictly below \(N\):
+their weighted index sums are nine, and
+\(9\beta_*+20\varepsilon+0.107<N\). Hence their right endpoints
+are at most \(N\), giving \(R_1+R_2+2R_3\le N\) and
+\(2R_1+2R_2+R_3\le N\).
+For the third interval the right end is above \(N\), since
+\(6M_*+C-13\varepsilon-2\Delta-0.107>N\);
+its left end is therefore at least \(N\).
+Consequently \(\sum_jL_j\ge N\), and \(R_4\le C\) gives
+\[
+ \sum_{j=1}^4 (R_j-L_j)\le 2N/3+C-N=1 .
+\]
+This rules out positive excess in the dense half of the last
+cells. The neighborhood has a real equality example: the
+semigroup generated by \((n/10,n/9)\cap\Z\) has three complete
+bands and a fourth clipped at the cap, of total width
+\(3n/28+O(1)\).
+
+\subsection{Completion of the proof}
+For each crossing of \eqref{e:joins}, the interval partitions
+in Appendix~\ref{app:verify} apply the preceding inequalities
+and the structural proofs in \textsf{S4}--\textsf{S9}. They show
+that the normalized count cannot stay above the claimed bound
+by a fixed positive amount on a sequence with \(\snd(n)\to\infty\).
+The same conclusion at \eqref{e:cm} follows from
+Section~\ref{s:small} and \textsf{S1}--\textsf{S3}.
+Use the interpolation in Section~\ref{s:interp}, then the
+uniform comparison and complement identity
+\eqref{e:gap}--\eqref{e:reflect2}.
+The lower constructions hold for every \(n\);
+sequences with arbitrarily large least nondivisor exist, for
+example \(n=\operatorname{lcm}(1,\ldots,j)\) as \(j\to\infty\).
+Thus both the all-target lower limit and the stronger stated
+subsequence convergence follow. The range \(c\ge1\) is the
+known exact formula from the introduction; it follows by
+pairing \(x,n-x\) below \(n\), omitting \(n\), and taking all
+integers above it. This proves Theorem~\ref{t:main}.
+
+\appendix
+\input{proof-index}
+\paragraph{Related work} Henriksson \cite{henriksson361} gives a variational description by periodic interval families. The result here evaluates the lower envelope explicitly and verifies it in Lean.
+
+\bibliographystyle{amsplain}
+\bibliography{references}
+\end{document}
+

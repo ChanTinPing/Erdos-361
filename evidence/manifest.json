@@ -1,0 +1,548 @@
+[
+  {
+    "ref": "b17b2e6be1b31fd525dc283f2b42e999fd51a938",
+    "path": "research/jsp-000299/semigroup-reduction-and-complement-duality.md",
+    "git_blob": "a53e4d006ee39d17107d50cf72d28f7d1c978a59",
+    "depth": 0,
+    "url": "https://github.com/ChanTinPing/Erdos-361/blob/main/evidence/sources/b17b2e6be1b31fd525dc283f2b42e999fd51a938/research/jsp-000299/semigroup-reduction-and-complement-duality.md"
+  },
+  {
+    "ref": "cb09c4cff5b04789c2999ecf1ea5900870744337",
+    "path": "research/jsp-000299/all-real-small-caps-exact-liminf.md",
+    "git_blob": "ee5a7eada9e0cfd49581d160d095ef3738d5012d",
+    "depth": 0,
+    "url": "https://github.com/ChanTinPing/Erdos-361/blob/main/evidence/sources/cb09c4cff5b04789c2999ecf1ea5900870744337/research/jsp-000299/all-real-small-caps-exact-liminf.md"
+  },
+  {
+    "ref": "84dabad365fd8795373115ad746e1bc37922b300",
+    "path": "research/jsp-000299/quarter-neighborhood-variable-modulus.md",
+    "git_blob": "1cbd8bd2f58c9bb901d9329d1cbf119cae020133",
+    "depth": 0,
+    "url": "https://github.com/ChanTinPing/Erdos-361/blob/main/evidence/sources/84dabad365fd8795373115ad746e1bc37922b300/research/jsp-000299/quarter-neighborhood-variable-modulus.md"
+  },
+  {
+    "ref": "888feb699d0cbe8eb318c272f053d9843127f747",
+    "path": "research/jsp-000299/first-quarter-transition-exact.md",
+    "git_blob": "86efcfc6a3d2eb86524047b3731b41edcba786d4",
+    "depth": 0,
+    "url": "https://github.com/ChanTinPing/Erdos-361/blob/main/evidence/sources/888feb699d0cbe8eb318c272f053d9843127f747/research/jsp-000299/first-quarter-transition-exact.md"
+  },
+  {
+    "ref": "f63d38143475967c439abcd0449568c361934146",
+    "path": "research/jsp-000299/second-quarter-transition-exact.md",
+    "git_blob": "78298e21b3f8e267a95ddd5f5d016afae3f2a54e",
+    "depth": 0,
+    "url": "https://github.com/ChanTinPing/Erdos-361/blob/main/evidence/sources/f63d38143475967c439abcd0449568c361934146/research/jsp-000299/second-quarter-transition-exact.md"
+  },
+  {
+    "ref": "126678b501b7f363274c2c798e854321182eb8e8",
+    "path": "research/lottery-high/jsp-000299/THIRD-CROSSING-EXACT-LIMINF.md",
+    "git_blob": "c733a7f70e2dc61a90e61d6b648f97d4d5f661f3",
+    "depth": 0,
+    "url": "https://github.com/ChanTinPing/Erdos-361/blob/main/evidence/sources/126678b501b7f363274c2c798e854321182eb8e8/research/lottery-high/jsp-000299/THIRD-CROSSING-EXACT-LIMINF.md"
+  },
+  {
+    "ref": "505b9732dc92edd4b5533f6f9c198acd47ab7b26",
+    "path": "research/jsp-000299/first-central-crossing-exact.md",
+    "git_blob": "a714aff1c4070e5c3d1824a9255a635afd3db233",
+    "depth": 0,
+    "url": "https://github.com/ChanTinPing/Erdos-361/blob/main/evidence/sources/505b9732dc92edd4b5533f6f9c198acd47ab7b26/research/jsp-000299/first-central-crossing-exact.md"
+  },
+  {
+    "ref": "045b3f877dca93f7e4b335b262f74d6ee084a5a0",
+    "path": "research/jsp-000299/second-central-crossing-exact.md",
+    "git_blob": "98b0208ce0e97e31fbb82635148ef1ff042af5d5",
+    "depth": 0,
+    "url": "https://github.com/ChanTinPing/Erdos-361/blob/main/evidence/sources/045b3f877dca93f7e4b335b262f74d6ee084a5a0/research/jsp-000299/second-central-crossing-exact.md"
+  },
+  {
+    "ref": "82d329982efbfdccf9967cd23fa4bdc41f60ff8f",
+    "path": "research/lottery-high/jsp-000299/37-84-EXACT-LIMINF.md",
+    "git_blob": "c2af63cd4d78d6204b26476764cc20bc7dc24472",
+    "depth": 0,
+    "url": "https://github.com/ChanTinPing/Erdos-361/blob/main/evidence/sources/82d329982efbfdccf9967cd23fa4bdc41f60ff8f/research/lottery-high/jsp-000299/37-84-EXACT-LIMINF.md"
+  },
+  {
+    "ref": "107c3b82a24fe9f4c6192b724059525c723ceb54",
+    "path": "research/jsp-000299/two-fifths-three-fifths-exact-liminf.md",
+    "git_blob": "0ba27987ca2eb61e1008665e55a2efb9657fc9b6",
+    "depth": 0,
+    "url": "https://github.com/ChanTinPing/Erdos-361/blob/main/evidence/sources/107c3b82a24fe9f4c6192b724059525c723ceb54/research/jsp-000299/two-fifths-three-fifths-exact-liminf.md"
+  },
+  {
+    "ref": "ed9cb560df94f694670357d70d6efdcf500b354b",
+    "path": "research/jsp-000299/reciprocal-complement-spectra.md",
+    "git_blob": "81b88db9d9e3a481b2f62d50bf0bce14f98ee684",
+    "depth": 1,
+    "url": "https://github.com/ChanTinPing/Erdos-361/blob/main/evidence/sources/ed9cb560df94f694670357d70d6efdcf500b354b/research/jsp-000299/reciprocal-complement-spectra.md"
+  },
+  {
+    "ref": "0c76e0c71cdc6d452940fd296a38acba8189d4b7",
+    "path": "research/jsp-000299/all-two-over-integer-liminf.md",
+    "git_blob": "50ff533ed3d31a1260ecb0881c7c30ac5da3211f",
+    "depth": 1,
+    "url": "https://github.com/ChanTinPing/Erdos-361/blob/main/evidence/sources/0c76e0c71cdc6d452940fd296a38acba8189d4b7/research/jsp-000299/all-two-over-integer-liminf.md"
+  },
+  {
+    "ref": "0772166f244b76786e063aeffd289469e3cf76ab",
+    "path": "research/jsp-000299/apery-multiplicity-reduction.md",
+    "git_blob": "0341b8f3186454e0dafabc3f97f38b3f2d2bef5f",
+    "depth": 1,
+    "url": "https://github.com/ChanTinPing/Erdos-361/blob/main/evidence/sources/0772166f244b76786e063aeffd289469e3cf76ab/research/jsp-000299/apery-multiplicity-reduction.md"
+  },
+  {
+    "ref": "61fa0c52369bb679eb36c8dd7738da48116b3313",
+    "path": "research/jsp-000299/sixth-neighborhood-two-layer-appendix.md",
+    "git_blob": "ab517b32965345948f95343df2be903a57926162",
+    "depth": 1,
+    "url": "https://github.com/ChanTinPing/Erdos-361/blob/main/evidence/sources/61fa0c52369bb679eb36c8dd7738da48116b3313/research/jsp-000299/sixth-neighborhood-two-layer-appendix.md"
+  },
+  {
+    "ref": "b4ecb6b9962b47a1033983e6004941e24df5efa4",
+    "path": "research/jsp-000299/two-sevenths-five-sevenths-exact-liminf.md",
+    "git_blob": "a599f1879679cf850d407c3c7691d64f2de67a62",
+    "depth": 1,
+    "url": "https://github.com/ChanTinPing/Erdos-361/blob/main/evidence/sources/b4ecb6b9962b47a1033983e6004941e24df5efa4/research/jsp-000299/two-sevenths-five-sevenths-exact-liminf.md"
+  },
+  {
+    "ref": "07e7327a5591cc2b271aa70698f107ef655db9af",
+    "path": "research/jsp-000299/fifth-neighborhood-variable-modulus.md",
+    "git_blob": "b2ce4084ec0d839ab9de9c5344418c89b8563b44",
+    "depth": 1,
+    "url": "https://github.com/ChanTinPing/Erdos-361/blob/main/evidence/sources/07e7327a5591cc2b271aa70698f107ef655db9af/research/jsp-000299/fifth-neighborhood-variable-modulus.md"
+  },
+  {
+    "ref": "0964323bd4d5e8fc17e5c32062b8b48c32875515",
+    "path": "research/jsp-000299/all-real-small-caps-exact-liminf.md",
+    "git_blob": "9ef930e70176c01af2e0607da1be4226f926f4cc",
+    "depth": 1,
+    "url": "https://github.com/ChanTinPing/Erdos-361/blob/main/evidence/sources/0964323bd4d5e8fc17e5c32062b8b48c32875515/research/jsp-000299/all-real-small-caps-exact-liminf.md"
+  },
+  {
+    "ref": "b1bfb2d90e0d7e2829a79f27b6c673134060e7a4",
+    "path": "research/jsp-000299/quarter-to-third-single-generator-envelope.md",
+    "git_blob": "17ddc57fd9eefabd3e4862ebb7a50ec71fea6264",
+    "depth": 1,
+    "url": "https://github.com/ChanTinPing/Erdos-361/blob/main/evidence/sources/b1bfb2d90e0d7e2829a79f27b6c673134060e7a4/research/jsp-000299/quarter-to-third-single-generator-envelope.md"
+  },
+  {
+    "ref": "e0fdcd6786e6c9ca7252e99620e3972a1d8ab0a4",
+    "path": "research/lottery-high/jsp-000299/THIRD-CROSSING-ONE-LAYER.md",
+    "git_blob": "4ef7a6549de2dad4f50df0e1f3f8c1b8e5087e5c",
+    "depth": 1,
+    "url": "https://github.com/ChanTinPing/Erdos-361/blob/main/evidence/sources/e0fdcd6786e6c9ca7252e99620e3972a1d8ab0a4/research/lottery-high/jsp-000299/THIRD-CROSSING-ONE-LAYER.md"
+  },
+  {
+    "ref": "9bf5c500f75e4ac6f8f966597f0be0fa6b400736",
+    "path": "research/lottery-high/jsp-000299/THIRD-CROSSING-TWO-LAYERS.md",
+    "git_blob": "a1350a88fc87465244bc926c91245a463b210f49",
+    "depth": 1,
+    "url": "https://github.com/ChanTinPing/Erdos-361/blob/main/evidence/sources/9bf5c500f75e4ac6f8f966597f0be0fa6b400736/research/lottery-high/jsp-000299/THIRD-CROSSING-TWO-LAYERS.md"
+  },
+  {
+    "ref": "c91989144e610f89fb94597340b4bf71013069bb",
+    "path": "research/jsp-000299/third-quarter-transition-three-layers.md",
+    "git_blob": "ab109efd8df76bcd93503d3d221c068e8ca0eba1",
+    "depth": 1,
+    "url": "https://github.com/ChanTinPing/Erdos-361/blob/main/evidence/sources/c91989144e610f89fb94597340b4bf71013069bb/research/jsp-000299/third-quarter-transition-three-layers.md"
+  },
+  {
+    "ref": "1674637ef7e4977b9233fae074b3b94e7b427c88",
+    "path": "research/jsp-000299/third-quarter-transition-four-layers.md",
+    "git_blob": "7a82806f678bc3d64b7dafdfb56e7a369f119bee",
+    "depth": 1,
+    "url": "https://github.com/ChanTinPing/Erdos-361/blob/main/evidence/sources/1674637ef7e4977b9233fae074b3b94e7b427c88/research/jsp-000299/third-quarter-transition-four-layers.md"
+  },
+  {
+    "ref": "6bd6e1b95c9b035286c7d2e2dd9bcf2d77780bbe",
+    "path": "research/lottery-high/jsp-000299/verify_third_crossing_ordinary_grid.py",
+    "git_blob": "d13d76e16e32f45521ec3880d449cff9eb498ff1",
+    "depth": 1,
+    "url": "https://github.com/ChanTinPing/Erdos-361/blob/main/evidence/sources/6bd6e1b95c9b035286c7d2e2dd9bcf2d77780bbe/research/lottery-high/jsp-000299/verify_third_crossing_ordinary_grid.py"
+  },
+  {
+    "ref": "314653c68d591afc10f95676342c0d612deca240",
+    "path": "research/lottery-high/jsp-000299/RANK-COMPRESSION-FOR-APERY-POTENTIALS.md",
+    "git_blob": "7a8e8ec37d5874bd5815babe2a610dfbdacd61db",
+    "depth": 1,
+    "url": "https://github.com/ChanTinPing/Erdos-361/blob/main/evidence/sources/314653c68d591afc10f95676342c0d612deca240/research/lottery-high/jsp-000299/RANK-COMPRESSION-FOR-APERY-POTENTIALS.md"
+  },
+  {
+    "ref": "74d771fb216e61139130948d920c6a91f86dbbf5",
+    "path": "research/jsp-000299/third-to-half-single-generator-envelope.md",
+    "git_blob": "76524fb46923ec8cd874b3531e310fb7bb31a44e",
+    "depth": 1,
+    "url": "https://github.com/ChanTinPing/Erdos-361/blob/main/evidence/sources/74d771fb216e61139130948d920c6a91f86dbbf5/research/jsp-000299/third-to-half-single-generator-envelope.md"
+  },
+  {
+    "ref": "fb8aac6a08e092357e98dde160fb4cc9b6dd4677",
+    "path": "research/jsp-000299/first-central-crossing-one-two-layers.md",
+    "git_blob": "334612170249a9c45a2e40e636e2659f03623426",
+    "depth": 1,
+    "url": "https://github.com/ChanTinPing/Erdos-361/blob/main/evidence/sources/fb8aac6a08e092357e98dde160fb4cc9b6dd4677/research/jsp-000299/first-central-crossing-one-two-layers.md"
+  },
+  {
+    "ref": "59b6ace11e6ca9c7ab9901e9a0a15c1beeee5225",
+    "path": "research/jsp-000299/first-central-crossing-three-layers.md",
+    "git_blob": "ea8aef4ef77e63ea8792f6715a3855ebef1593c4",
+    "depth": 1,
+    "url": "https://github.com/ChanTinPing/Erdos-361/blob/main/evidence/sources/59b6ace11e6ca9c7ab9901e9a0a15c1beeee5225/research/jsp-000299/first-central-crossing-three-layers.md"
+  },
+  {
+    "ref": "ac70089f39a6f283076a55cbd16d03e611e31b12",
+    "path": "research/jsp-000299/first-central-crossing-four-five-layers.md",
+    "git_blob": "f676cf8257e4c45c44df2bf809a7b32a8fa5bfbe",
+    "depth": 1,
+    "url": "https://github.com/ChanTinPing/Erdos-361/blob/main/evidence/sources/ac70089f39a6f283076a55cbd16d03e611e31b12/research/jsp-000299/first-central-crossing-four-five-layers.md"
+  },
+  {
+    "ref": "a986bb814d04bba14b36a88e21c1139732b372b9",
+    "path": "research/jsp-000299/verify-first-central-outer-layers.py",
+    "git_blob": "9f9ed7d4fe1ba71ead692c4b5975020885338f6b",
+    "depth": 1,
+    "url": "https://github.com/ChanTinPing/Erdos-361/blob/main/evidence/sources/a986bb814d04bba14b36a88e21c1139732b372b9/research/jsp-000299/verify-first-central-outer-layers.py"
+  },
+  {
+    "ref": "e7c7a448d942797098b6be1b633b15eb3eab6e22",
+    "path": "research/jsp-000299/cap-59-140-partial-upper.md",
+    "git_blob": "4a9e6c1d5e6f9f81ccb815fffc2acc0fd65d3d63",
+    "depth": 3,
+    "url": "https://github.com/ChanTinPing/Erdos-361/blob/main/evidence/sources/e7c7a448d942797098b6be1b633b15eb3eab6e22/research/jsp-000299/cap-59-140-partial-upper.md"
+  },
+  {
+    "ref": "2f7caaba4ad0e789ec0acee62c3cc4e00b835516",
+    "path": "research/jsp-000299/cap-59-140-four-layers-and-five-low.md",
+    "git_blob": "7c8b63f3b75b0ca2f4fa3a4034b11d61f54cd25e",
+    "depth": 1,
+    "url": "https://github.com/ChanTinPing/Erdos-361/blob/main/evidence/sources/2f7caaba4ad0e789ec0acee62c3cc4e00b835516/research/jsp-000299/cap-59-140-four-layers-and-five-low.md"
+  },
+  {
+    "ref": "1631da428d57a41e7d3766d9e6c8461ba566b86f",
+    "path": "research/jsp-000299/cap-59-140-three-modulus-lower.md",
+    "git_blob": "c1e0f2b227a7f86f88b8c471f64e58b698235da5",
+    "depth": 1,
+    "url": "https://github.com/ChanTinPing/Erdos-361/blob/main/evidence/sources/1631da428d57a41e7d3766d9e6c8461ba566b86f/research/jsp-000299/cap-59-140-three-modulus-lower.md"
+  },
+  {
+    "ref": "48331fabcf531bf9fe48199a4cb79bc7bc2db56a",
+    "path": "research/jsp-000299/second-central-crossing-three-layer-high.md",
+    "git_blob": "758dc30c474564da14f58808a8e02234ae8ff020",
+    "depth": 1,
+    "url": "https://github.com/ChanTinPing/Erdos-361/blob/main/evidence/sources/48331fabcf531bf9fe48199a4cb79bc7bc2db56a/research/jsp-000299/second-central-crossing-three-layer-high.md"
+  },
+  {
+    "ref": "2952a1f944b382a7e119dca8c92a227e75b53a62",
+    "path": "research/jsp-000299/verify-cap-59-140-middle-boxes.py",
+    "git_blob": "0e1f00360100a4afd98789d960d322d5eae4a26b",
+    "depth": 1,
+    "url": "https://github.com/ChanTinPing/Erdos-361/blob/main/evidence/sources/2952a1f944b382a7e119dca8c92a227e75b53a62/research/jsp-000299/verify-cap-59-140-middle-boxes.py"
+  },
+  {
+    "ref": "53355dee7e0640de559e78b2c35def94f2d18ae1",
+    "path": "research/jsp-000299/cap-59-140-three-layer-residual-below-five-fourths.md",
+    "git_blob": "7c04cd3bb6a3870ea83ced4135daa5b252d943f3",
+    "depth": 1,
+    "url": "https://github.com/ChanTinPing/Erdos-361/blob/main/evidence/sources/53355dee7e0640de559e78b2c35def94f2d18ae1/research/jsp-000299/cap-59-140-three-layer-residual-below-five-fourths.md"
+  },
+  {
+    "ref": "9ca64597837b3a19c3e59df4b583c92dfe6465af",
+    "path": "research/jsp-000299/second-central-crossing-low-only-extension.md",
+    "git_blob": "44984ab318d3fe09b3a2b19adf2527bdff882c5f",
+    "depth": 1,
+    "url": "https://github.com/ChanTinPing/Erdos-361/blob/main/evidence/sources/9ca64597837b3a19c3e59df4b583c92dfe6465af/research/jsp-000299/second-central-crossing-low-only-extension.md"
+  },
+  {
+    "ref": "483043027d907ff4ab599266ddc6931d56375586",
+    "path": "research/lottery-high/jsp-000299/37-84-LARGE-APERY-RANGES.md",
+    "git_blob": "2baa0b9af86b3841c755c2b17bba1851b3b2232e",
+    "depth": 1,
+    "url": "https://github.com/ChanTinPing/Erdos-361/blob/main/evidence/sources/483043027d907ff4ab599266ddc6931d56375586/research/lottery-high/jsp-000299/37-84-LARGE-APERY-RANGES.md"
+  },
+  {
+    "ref": "cbbd8fd658f6998dda5a80d6215273047f074011",
+    "path": "research/lottery-high/jsp-000299/37-84-FINAL-THREE-LAYER-MODULI.md",
+    "git_blob": "646fcfa746507257f0e8fb5fee578edb400577f9",
+    "depth": 1,
+    "url": "https://github.com/ChanTinPing/Erdos-361/blob/main/evidence/sources/cbbd8fd658f6998dda5a80d6215273047f074011/research/lottery-high/jsp-000299/37-84-FINAL-THREE-LAYER-MODULI.md"
+  },
+  {
+    "ref": "7fab253bfad1e51bde0b613cce09e2a847d18f8e",
+    "path": "research/lottery-high/jsp-000299/verify_37_84_final_three_layer_boxes.py",
+    "git_blob": "45b5e441dcf2f2a15304893210f57d1b4c03ea05",
+    "depth": 1,
+    "url": "https://github.com/ChanTinPing/Erdos-361/blob/main/evidence/sources/7fab253bfad1e51bde0b613cce09e2a847d18f8e/research/lottery-high/jsp-000299/verify_37_84_final_three_layer_boxes.py"
+  },
+  {
+    "ref": "232091287a47827b28747c07ba7c34d9f96d921a",
+    "path": "research/lottery-high/jsp-000299/verify_37_84_outer_four_layers.py",
+    "git_blob": "9f809c35e9bc344ac1248c1e272ffc8d2b37c9be",
+    "depth": 1,
+    "url": "https://github.com/ChanTinPing/Erdos-361/blob/main/evidence/sources/232091287a47827b28747c07ba7c34d9f96d921a/research/lottery-high/jsp-000299/verify_37_84_outer_four_layers.py"
+  },
+  {
+    "ref": "76aaf13cce08484ba07855bb2acab5c7a421f451",
+    "path": "research/jsp-000299/cap-37-84-four-layer-complete.md",
+    "git_blob": "f958aef6b9610c0b1061cb4e96ebfc2432ff5620",
+    "depth": 1,
+    "url": "https://github.com/ChanTinPing/Erdos-361/blob/main/evidence/sources/76aaf13cce08484ba07855bb2acab5c7a421f451/research/jsp-000299/cap-37-84-four-layer-complete.md"
+  },
+  {
+    "ref": "20e20e11ae5504c8fdb054b8ef0e53764bd4fb0d",
+    "path": "research/jsp-000299/verify-cap-37-84-four-layer-boxes.py",
+    "git_blob": "0a5b9c4fff1332a00bc1afbb98349f30ee53f2d3",
+    "depth": 1,
+    "url": "https://github.com/ChanTinPing/Erdos-361/blob/main/evidence/sources/20e20e11ae5504c8fdb054b8ef0e53764bd4fb0d/research/jsp-000299/verify-cap-37-84-four-layer-boxes.py"
+  },
+  {
+    "ref": "86161279036f42322c77579cb53f86ae86297e9e",
+    "path": "research/jsp-000299/cap-37-84-dense-four-band.md",
+    "git_blob": "ed600e5ac3657336e0db5a984ec60914898fc370",
+    "depth": 1,
+    "url": "https://github.com/ChanTinPing/Erdos-361/blob/main/evidence/sources/86161279036f42322c77579cb53f86ae86297e9e/research/jsp-000299/cap-37-84-dense-four-band.md"
+  },
+  {
+    "ref": "189c1b298a85a75dd3d65bc7832e8ab8543ce876",
+    "path": "research/lottery-high/jsp-000299/37-84-FIVE-TO-SEVEN-PHASE-RANGES.md",
+    "git_blob": "08a24a22873b23b6246afc3c441e313fe69d0861",
+    "depth": 1,
+    "url": "https://github.com/ChanTinPing/Erdos-361/blob/main/evidence/sources/189c1b298a85a75dd3d65bc7832e8ab8543ce876/research/lottery-high/jsp-000299/37-84-FIVE-TO-SEVEN-PHASE-RANGES.md"
+  },
+  {
+    "ref": "40f2649025f735f6e2b922fa6f188e86b0f438a8",
+    "path": "research/lottery-high/jsp-000299/verify_37_84_ordinary_8_16_grid.py",
+    "git_blob": "223f442c759857933875b846fb8e2ab0c0daea9e",
+    "depth": 1,
+    "url": "https://github.com/ChanTinPing/Erdos-361/blob/main/evidence/sources/40f2649025f735f6e2b922fa6f188e86b0f438a8/research/lottery-high/jsp-000299/verify_37_84_ordinary_8_16_grid.py"
+  },
+  {
+    "ref": "4c5cc10e714560490b1bfe59755528586b2ec14b",
+    "path": "research/jsp-000299/second-central-crossing-exact.md",
+    "git_blob": "98b0208ce0e97e31fbb82635148ef1ff042af5d5",
+    "depth": 1,
+    "url": "https://github.com/ChanTinPing/Erdos-361/blob/main/evidence/sources/4c5cc10e714560490b1bfe59755528586b2ec14b/research/jsp-000299/second-central-crossing-exact.md"
+  },
+  {
+    "ref": "478eb9eebaeea45799f9178aefb1a094ddc1d7d2",
+    "path": "research/jsp-000299/two-fifths-discrete-apery-layer-certificates.md",
+    "git_blob": "ef378087d857363a8d48419ad4cb79c2b6d900b4",
+    "depth": 1,
+    "url": "https://github.com/ChanTinPing/Erdos-361/blob/main/evidence/sources/478eb9eebaeea45799f9178aefb1a094ddc1d7d2/research/jsp-000299/two-fifths-discrete-apery-layer-certificates.md"
+  },
+  {
+    "ref": "0ebe6a28f7315c1577fbdbdddb90be2c34fc625b",
+    "path": "research/jsp-000299/two-fifths-sharp-tenth-above-one-sixth.md",
+    "git_blob": "4e596e9616f90c704cd80d99c1a8aae5482e0c7c",
+    "depth": 1,
+    "url": "https://github.com/ChanTinPing/Erdos-361/blob/main/evidence/sources/0ebe6a28f7315c1577fbdbdddb90be2c34fc625b/research/jsp-000299/two-fifths-sharp-tenth-above-one-sixth.md"
+  },
+  {
+    "ref": "ec47ddda03e8fa6db50977140dde836dafc92d05",
+    "path": "research/jsp-000299/linear-inverse-threshold-and-limit-spectra.md",
+    "git_blob": "f564f018666c75aad066e068a74405a70d0d73cf",
+    "depth": 2,
+    "url": "https://github.com/ChanTinPing/Erdos-361/blob/main/evidence/sources/ec47ddda03e8fa6db50977140dde836dafc92d05/research/jsp-000299/linear-inverse-threshold-and-limit-spectra.md"
+  },
+  {
+    "ref": "1f9e69c9e4ae42aa9e584ae3036ec0a5bed599b5",
+    "path": "research/jsp-000299/fixed-class-nonconvergence-and-full-reciprocal-spectra.md",
+    "git_blob": "21c2275dbbbecb0a4dba62eb69ab838b76dd95b6",
+    "depth": 2,
+    "url": "https://github.com/ChanTinPing/Erdos-361/blob/main/evidence/sources/1f9e69c9e4ae42aa9e584ae3036ec0a5bed599b5/research/jsp-000299/fixed-class-nonconvergence-and-full-reciprocal-spectra.md"
+  },
+  {
+    "ref": "d46805c95bcb71fbdd01ca00da54f4ca06e26eea",
+    "path": "research/jsp-000299/two-ninths-seven-ninths-exact-liminf.md",
+    "git_blob": "6f59a07b9da69ad2e3ae41eacc29720af9660d3f",
+    "depth": 2,
+    "url": "https://github.com/ChanTinPing/Erdos-361/blob/main/evidence/sources/d46805c95bcb71fbdd01ca00da54f4ca06e26eea/research/jsp-000299/two-ninths-seven-ninths-exact-liminf.md"
+  },
+  {
+    "ref": "28fb61afebb9ec8cda6a6dfe261aefd2e3a6e9e1",
+    "path": "research/lottery-high/jsp-000299/SHARP-SUBLINEAR-PERIOD-BOUND.md",
+    "git_blob": "af83cc3376dcf1e6204c7ea625c631aed0650157",
+    "depth": 2,
+    "url": "https://github.com/ChanTinPing/Erdos-361/blob/main/evidence/sources/28fb61afebb9ec8cda6a6dfe261aefd2e3a6e9e1/research/lottery-high/jsp-000299/SHARP-SUBLINEAR-PERIOD-BOUND.md"
+  },
+  {
+    "ref": "659098c08055956c3dfbceca66077311f3490571",
+    "path": "research/lottery-high/jsp-000299/verify_third_crossing_one_layer.py",
+    "git_blob": "6da43a5cc0bc0da12099dbe8fd091742efd382ac",
+    "depth": 2,
+    "url": "https://github.com/ChanTinPing/Erdos-361/blob/main/evidence/sources/659098c08055956c3dfbceca66077311f3490571/research/lottery-high/jsp-000299/verify_third_crossing_one_layer.py"
+  },
+  {
+    "ref": "c137b751b72b6c8eff95a475fb987bf8ec5f5868",
+    "path": "research/jsp-000299/finite-cyclic-potential-reduction.md",
+    "git_blob": "619ec29698c17a43434d5550f8e384bc0df8f8c7",
+    "depth": 2,
+    "url": "https://github.com/ChanTinPing/Erdos-361/blob/main/evidence/sources/c137b751b72b6c8eff95a475fb987bf8ec5f5868/research/jsp-000299/finite-cyclic-potential-reduction.md"
+  },
+  {
+    "ref": "683c63019f9619b72668e7c9e129de8f15cc1c22",
+    "path": "research/jsp-000299/verify_cap_59_140_ordinary_cells.py",
+    "git_blob": "2dccd855f011860f7fd0baebdbb0bb28bf9f8995",
+    "depth": 2,
+    "url": "https://github.com/ChanTinPing/Erdos-361/blob/main/evidence/sources/683c63019f9619b72668e7c9e129de8f15cc1c22/research/jsp-000299/verify_cap_59_140_ordinary_cells.py"
+  },
+  {
+    "ref": "4ba3c427fd557529f0c46ce1b83593952ce4a363",
+    "path": "research/jsp-000299/verify_cap_59_140_four_layers.py",
+    "git_blob": "eecfb5f649bf86b73bab9b0b32a0e2e3576c9824",
+    "depth": 2,
+    "url": "https://github.com/ChanTinPing/Erdos-361/blob/main/evidence/sources/4ba3c427fd557529f0c46ce1b83593952ce4a363/research/jsp-000299/verify_cap_59_140_four_layers.py"
+  },
+  {
+    "ref": "64e036aee8cec5501e813c3db93eb11bdf146a5b",
+    "path": "research/jsp-000299/verify_cap_59_140_three_phase_lower.py",
+    "git_blob": "b993d804cf4d1bba00804323c7fa86452e2783d1",
+    "depth": 2,
+    "url": "https://github.com/ChanTinPing/Erdos-361/blob/main/evidence/sources/64e036aee8cec5501e813c3db93eb11bdf146a5b/research/jsp-000299/verify_cap_59_140_three_phase_lower.py"
+  },
+  {
+    "ref": "59748cae2c6e9714f11d18933a1f08fe4f6ddb9d",
+    "path": "research/jsp-000299/verify_cap_59_140_three_early_mass.py",
+    "git_blob": "8c41ad737838656d2eb79e146c994586bd36a629",
+    "depth": 2,
+    "url": "https://github.com/ChanTinPing/Erdos-361/blob/main/evidence/sources/59748cae2c6e9714f11d18933a1f08fe4f6ddb9d/research/jsp-000299/verify_cap_59_140_three_early_mass.py"
+  },
+  {
+    "ref": "755e800217a790019e76eb483982229afff4ead9",
+    "path": "research/jsp-000299/verify_cap_59_140_two_modulus_box.py",
+    "git_blob": "0b22dd16b761cb94a5e5b9fab3f3e012b0c6ca78",
+    "depth": 2,
+    "url": "https://github.com/ChanTinPing/Erdos-361/blob/main/evidence/sources/755e800217a790019e76eb483982229afff4ead9/research/jsp-000299/verify_cap_59_140_two_modulus_box.py"
+  },
+  {
+    "ref": "6a766e2f3b0979be61ba7355a12d6de772607b9c",
+    "path": "research/jsp-000299/verify_cap_59_140_three_modulus_lower.py",
+    "git_blob": "07e0a4e684033073b408dfeb5b18fede504fa6db",
+    "depth": 2,
+    "url": "https://github.com/ChanTinPing/Erdos-361/blob/main/evidence/sources/6a766e2f3b0979be61ba7355a12d6de772607b9c/research/jsp-000299/verify_cap_59_140_three_modulus_lower.py"
+  },
+  {
+    "ref": "7854be8b11b3148139e71f1b555754d00c20a574",
+    "path": "research/jsp-000299/cap-37-84-dense-four-band.md",
+    "git_blob": "e74043a181c4bb4eb0e36a0ac12d836905492d72",
+    "depth": 2,
+    "url": "https://github.com/ChanTinPing/Erdos-361/blob/main/evidence/sources/7854be8b11b3148139e71f1b555754d00c20a574/research/jsp-000299/cap-37-84-dense-four-band.md"
+  },
+  {
+    "ref": "4a5a96a2b4d595ff387afed301700ccbbcdf3623",
+    "path": "research/jsp-000299/cap-59-140-five-phase-layers.md",
+    "git_blob": "6dc1423e04a16fb270bd26ef455d6db397b8076b",
+    "depth": 3,
+    "url": "https://github.com/ChanTinPing/Erdos-361/blob/main/evidence/sources/4a5a96a2b4d595ff387afed301700ccbbcdf3623/research/jsp-000299/cap-59-140-five-phase-layers.md"
+  },
+  {
+    "ref": "250f473d6923d60284db9a0000d1149b2fd01be9",
+    "path": "research/lottery-high/jsp-000299/verify_37_84_layers_5_7_ordinary.py",
+    "git_blob": "21b982fb5b55776ddd06a58f8289b5ae15dac0b4",
+    "depth": 2,
+    "url": "https://github.com/ChanTinPing/Erdos-361/blob/main/evidence/sources/250f473d6923d60284db9a0000d1149b2fd01be9/research/lottery-high/jsp-000299/verify_37_84_layers_5_7_ordinary.py"
+  },
+  {
+    "ref": "722745e1bb3dc64cb9a902946e7b89b7f3b51833",
+    "path": "research/lottery-high/jsp-000299/verify_37_84_five_seven_phase_windows.py",
+    "git_blob": "98f8f19ae89f9d33c86da7ca6fe3f99934c99cfe",
+    "depth": 2,
+    "url": "https://github.com/ChanTinPing/Erdos-361/blob/main/evidence/sources/722745e1bb3dc64cb9a902946e7b89b7f3b51833/research/lottery-high/jsp-000299/verify_37_84_five_seven_phase_windows.py"
+  },
+  {
+    "ref": "cf2b6e328b969b558455cf53f33c241f97295dd3",
+    "path": "research/lottery-high/jsp-000299/verify_37_84_six_lev_phase_windows.py",
+    "git_blob": "014419970d96c1bc4151333e05c9a12021b578b2",
+    "depth": 2,
+    "url": "https://github.com/ChanTinPing/Erdos-361/blob/main/evidence/sources/cf2b6e328b969b558455cf53f33c241f97295dd3/research/lottery-high/jsp-000299/verify_37_84_six_lev_phase_windows.py"
+  },
+  {
+    "ref": "5ae71a896bfc338b2a02abd44aab5b0b8b5e57a9",
+    "path": "research/jsp-000299/two-fifths-packet-lower-bound.md",
+    "git_blob": "182769b1dfc475582c7b2222f53a6614a7df2c04",
+    "depth": 2,
+    "url": "https://github.com/ChanTinPing/Erdos-361/blob/main/evidence/sources/5ae71a896bfc338b2a02abd44aab5b0b8b5e57a9/research/jsp-000299/two-fifths-packet-lower-bound.md"
+  },
+  {
+    "ref": "d97a83cbcad26e3eccba37f199691f33c9da4e58",
+    "path": "research/jsp-000299/two-fifths-large-multiplicity.md",
+    "git_blob": "77b539bb5048e0e0f2e537361ff861466b101c11",
+    "depth": 2,
+    "url": "https://github.com/ChanTinPing/Erdos-361/blob/main/evidence/sources/d97a83cbcad26e3eccba37f199691f33c9da4e58/research/jsp-000299/two-fifths-large-multiplicity.md"
+  },
+  {
+    "ref": "900f9fc9f74c13d3e84fd42174ce0e67a2dd35ea",
+    "path": "research/jsp-000299/two-fifths-multiplicity-below-one-fifth.md",
+    "git_blob": "9eda02a5f96ffa3b572d38d6a62c5ca55f656e34",
+    "depth": 2,
+    "url": "https://github.com/ChanTinPing/Erdos-361/blob/main/evidence/sources/900f9fc9f74c13d3e84fd42174ce0e67a2dd35ea/research/jsp-000299/two-fifths-multiplicity-below-one-fifth.md"
+  },
+  {
+    "ref": "5aa3e0f5a59cddadef7ef19810dc9f1a62f1c543",
+    "path": "research/jsp-000299/reciprocal-neighborhoods-and-exterior.md",
+    "git_blob": "688cb47c3dee5ed955190604e021e16603e965be",
+    "depth": 3,
+    "url": "https://github.com/ChanTinPing/Erdos-361/blob/main/evidence/sources/5aa3e0f5a59cddadef7ef19810dc9f1a62f1c543/research/jsp-000299/reciprocal-neighborhoods-and-exterior.md"
+  },
+  {
+    "ref": "2a9390da0e62dd384482fc821e9cc130602933fb",
+    "path": "research/jsp-000299/exact-inverse-range-and-odd-conjecture.md",
+    "git_blob": "f9593aaf4897793a1b19870b400b237f78e9e39b",
+    "depth": 3,
+    "url": "https://github.com/ChanTinPing/Erdos-361/blob/main/evidence/sources/2a9390da0e62dd384482fc821e9cc130602933fb/research/jsp-000299/exact-inverse-range-and-odd-conjecture.md"
+  },
+  {
+    "ref": "85feb1a73ec4b8b423c58c3d06c895c60186e4eb",
+    "path": "research/lottery-high/jsp-000299/STRATIFIED-APERY-AND-COMMON-PERIOD-OBSTRUCTIONS.md",
+    "git_blob": "45f173ea240134ae53cd5e3ebf8fa04b9df7e3ae",
+    "depth": 3,
+    "url": "https://github.com/ChanTinPing/Erdos-361/blob/main/evidence/sources/85feb1a73ec4b8b423c58c3d06c895c60186e4eb/research/lottery-high/jsp-000299/STRATIFIED-APERY-AND-COMMON-PERIOD-OBSTRUCTIONS.md"
+  },
+  {
+    "ref": "229fd816105f28ff241b43b9a0592c86b69679dd",
+    "path": "research/lottery-high/jsp-000299/LARGE-PERIOD-AND-INDEX-FOUR-BARRIER.md",
+    "git_blob": "5dafbcc7d5c3a4c62e359410dbd5eaf70de534a8",
+    "depth": 3,
+    "url": "https://github.com/ChanTinPing/Erdos-361/blob/main/evidence/sources/229fd816105f28ff241b43b9a0592c86b69679dd/research/lottery-high/jsp-000299/LARGE-PERIOD-AND-INDEX-FOUR-BARRIER.md"
+  },
+  {
+    "ref": "40a8c94132fcac1d359423d0f6f1b974681fde51",
+    "path": "research/jsp-000299/two-fifths-three-fifths-exact-liminf.md",
+    "git_blob": "0ba27987ca2eb61e1008665e55a2efb9657fc9b6",
+    "depth": 3,
+    "url": "https://github.com/ChanTinPing/Erdos-361/blob/main/evidence/sources/40a8c94132fcac1d359423d0f6f1b974681fde51/research/jsp-000299/two-fifths-three-fifths-exact-liminf.md"
+  },
+  {
+    "ref": "0fc83629f54d55b7e98aeed7c40b5932353df55c",
+    "path": "research/jsp-000299/verify_cap_59_140_five_phase_layers.py",
+    "git_blob": "3a78a37c8e10fcd5d36c4aa6cc2c75e3141c1a12",
+    "depth": 3,
+    "url": "https://github.com/ChanTinPing/Erdos-361/blob/main/evidence/sources/0fc83629f54d55b7e98aeed7c40b5932353df55c/research/jsp-000299/verify_cap_59_140_five_phase_layers.py"
+  },
+  {
+    "ref": "215d482d03c1daf3317a23e7e5e949b0fd45f0c6",
+    "path": "research/jsp-000299/all-fixed-q-first-transition.md",
+    "git_blob": "1fa5b78462c95cb9ddc503a7242fc1a945e53528",
+    "depth": 4,
+    "url": "https://github.com/ChanTinPing/Erdos-361/blob/main/evidence/sources/215d482d03c1daf3317a23e7e5e949b0fd45f0c6/research/jsp-000299/all-fixed-q-first-transition.md"
+  },
+  {
+    "ref": "786c8298b71333459486d7f49a3ed18d24b670ff",
+    "path": "research/lottery-high/jsp-000299/CYCLIC-QUOTIENT-AND-PRIME-RECTIFICATION.md",
+    "git_blob": "5e84ec78dc611d7c4a83102c2f24dee5555593dd",
+    "depth": 4,
+    "url": "https://github.com/ChanTinPing/Erdos-361/blob/main/evidence/sources/786c8298b71333459486d7f49a3ed18d24b670ff/research/lottery-high/jsp-000299/CYCLIC-QUOTIENT-AND-PRIME-RECTIFICATION.md"
+  },
+  {
+    "ref": "79a71fe1cf7e31eb24c89aa76bc47498191ccd9c",
+    "path": "research/lottery-high/jsp-000299/TWO-TRACK-REFILL-AND-FREIMAN-DIMENSION.md",
+    "git_blob": "84cdf061ab2d9cb3d6e4687f131b0fd685bead5d",
+    "depth": 4,
+    "url": "https://github.com/ChanTinPing/Erdos-361/blob/main/evidence/sources/79a71fe1cf7e31eb24c89aa76bc47498191ccd9c/research/lottery-high/jsp-000299/TWO-TRACK-REFILL-AND-FREIMAN-DIMENSION.md"
+  },
+  {
+    "ref": "2b55c2bc2b1539a2c2a878949881b59c6318bbb1",
+    "path": "research/jsp-000299/two-fifths-discrete-apery-layer-certificates.md",
+    "git_blob": "5d1becc6678e406fc66401f846d9196e72c16ec8",
+    "depth": 3,
+    "url": "https://github.com/ChanTinPing/Erdos-361/blob/main/evidence/sources/2b55c2bc2b1539a2c2a878949881b59c6318bbb1/research/jsp-000299/two-fifths-discrete-apery-layer-certificates.md"
+  }
+]

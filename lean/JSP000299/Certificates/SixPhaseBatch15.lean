@@ -1,0 +1,113 @@
+import JSP000299.Certificates.SixPhaseFastCertificate
+
+open scoped BigOperators
+namespace JSP000299.Certificates.FiveSeven
+set_option maxHeartbeats 12000000
+set_option maxRecDepth 10000
+
+def sixPhase075 : SixPhaseCertificate 32 42 8 2 where
+  rows := ![.basic (.mono 4 5), .basic (.mono 5 6), .basic (.mono 6 7), .basic (.mono 7 8), .basic (.mono 8 9), .basic (.mono 10 11), .basic (.mono 13 14), .basic (.mono 14 15), .basic (.mono 15 16), .basic (.mono 16 17), .basic (.mono 18 19), .basic (.mono 19 20), .basic (.mono 20 21), .basic (.mono 28 29), .basic (.mono 29 30), .reduced 38 1 1 (by decide) 8 ![⟨(2689 / 3168), (135469 / 155925), 6, 6, 0, false⟩, ⟨(135469 / 155925), (11059 / 12474), 2, 9, 0, false⟩, ⟨(11059 / 12474), (109238 / 121275), 8, 4, 0, false⟩, ⟨(109238 / 121275), (6151 / 6600), 4, 7, 0, false⟩, ⟨(2689 / 3168), (16553 / 19404), 5, 7, 1, false⟩, ⟨(16553 / 19404), (7349 / 8316), 6, 6, 1, false⟩, ⟨(7349 / 8316), (32107 / 34650), 7, 5, 1, false⟩, ⟨(32107 / 34650), (6151 / 6600), 8, 4, 1, false⟩], .reduced 39 1 1 (by decide) 8 ![⟨(101 / 132), (135469 / 173250), 8, 5, 0, false⟩, ⟨(135469 / 173250), (11059 / 13860), 2, 10, 0, false⟩, ⟨(11059 / 13860), (767 / 924), 4, 8, 0, false⟩, ⟨(767 / 924), (33593 / 39600), 6, 6, 0, false⟩, ⟨(135469 / 173250), (11059 / 13860), 2, 10, 1, false⟩, ⟨(11059 / 13860), (20263 / 24948), 3, 9, 1, false⟩, ⟨(20263 / 24948), (767 / 924), 4, 8, 1, false⟩, ⟨(767 / 924), (33593 / 39600), 5, 7, 1, false⟩], .basic (.span 41), .reduced 8 1 5 (by decide) 1 ![⟨(10639 / 3168), (1893 / 550), 8, 1, 0, false⟩], .reduced 9 1 4 (by decide) 3 ![⟨(1729 / 528), (767 / 231), 4, 2, 0, false⟩, ⟨(767 / 231), (132983 / 39600), 8, 1, 0, false⟩, ⟨(1729 / 528), (767 / 231), 4, 2, 1, false⟩], .reduced 10 1 4 (by decide) 2 ![⟨(919 / 288), (12967 / 3960), 4, 2, 0, false⟩, ⟨(919 / 288), (12967 / 3960), 4, 2, 1, false⟩], .reduced 11 1 4 (by decide) 3 ![⟨(54619 / 17325), (3829 / 1200), 4, 2, 0, false⟩, ⟨(2461 / 792), (54619 / 17325), 9, 1, 1, false⟩, ⟨(54619 / 17325), (3829 / 1200), 4, 2, 1, false⟩], .reduced 17 1 3 (by decide) 4 ![⟨(4127 / 1584), (135469 / 51975), 6, 2, 0, false⟩, ⟨(135469 / 51975), (11059 / 4158), 2, 3, 0, false⟩, ⟨(4127 / 1584), (7349 / 2772), 6, 2, 1, false⟩, ⟨(7349 / 2772), (11831 / 4400), 9, 1, 1, false⟩], .reduced 19 1 3 (by decide) 2 ![⟨(1931 / 792), (99853 / 39600), 6, 2, 0, false⟩, ⟨(1931 / 792), (99853 / 39600), 6, 2, 1, false⟩], .reduced 20 1 3 (by decide) 4 ![⟨(7459 / 3168), (9223 / 3850), 10, 1, 0, false⟩, ⟨(9223 / 3850), (1609 / 660), 6, 2, 0, false⟩, ⟨(7459 / 3168), (20263 / 8316), 3, 3, 1, false⟩, ⟨(20263 / 8316), (1609 / 660), 6, 2, 1, false⟩], .reduced 25 1 2 (by decide) 5 ![⟨(3067 / 1584), (135469 / 69300), 8, 2, 0, false⟩, ⟨(135469 / 69300), (11059 / 5544), 2, 4, 0, false⟩, ⟨(11059 / 5544), (3199 / 1584), 10, 1, 0, false⟩, ⟨(3067 / 1584), (135469 / 69300), 5, 3, 1, false⟩, ⟨(135469 / 69300), (11059 / 5544), 2, 4, 1, false⟩], .reduced 29 1 2 (by decide) 4 ![⟨(2537 / 1584), (767 / 462), 4, 4, 0, false⟩, ⟨(767 / 462), (22241 / 13200), 6, 3, 0, false⟩, ⟨(2537 / 1584), (767 / 462), 4, 4, 1, false⟩, ⟨(767 / 462), (22241 / 13200), 8, 2, 1, false⟩], .early 40, .reduced 4 5 5 (by decide) 1 ![⟨(10639 / 3168), (37387 / 9900), 8, 1, 0, false⟩], .reduced 5 4 5 (by decide) 1 ![⟨(10639 / 3168), (9749 / 2640), 8, 1, 0, false⟩], .basic (.window [0, 0, 28]), .basic (.window [9, 9, 30, 30])]
+  weight := ![(1 / 2), (3 / 2), (3 / 2), (3 / 2), (3 / 2), 2, 1, 1, 1, 1, 1, 1, 1, (1 / 2), (1 / 2), 1, 1, (5 / 2), 1, (1 / 2), (5 / 2), (1 / 2), 1, 2, 2, 1, 1, 1, (1 / 2), 1, (1 / 2), (1 / 4)]
+  measured := [0, 8, 16, 24, 32, 40]
+  low := (265 / 396)
+  high := (3313 / 4950)
+
+theorem sixPhase075_verified : sixPhase075.Verified ((4532807 / 4752000) : ℚ) := by
+  exact (show sixPhase075.FastVerified ((4532807 / 4752000) : ℚ) from by decide +kernel).toVerified
+
+theorem sixPhase075_upper
+    {S : ℕ→AddSubmonoid ℕ} {r : ℕ→ℝ} {F : ℝ→ℝ} {A : ℝ}
+    (hl : (((265 / 396) : ℚ) : ℝ)≤A) (hr : A≤(((3313 / 4950) : ℚ) : ℝ))
+    (p : JSP000299.RealizedPrefixLimit S r F) (src : SixForbiddenProfile S r F A 2)
+    (prof : TruePhaseProfile (28/3) (37/9) A 8 (aperyMass F A ∘ phaseTime (37/9) A 8))
+    (mono : Monotone (aperyMass F A)) (hzero : F (37/9-6*A)=0) :
+    (∑ j∈Finset.range 6,(aperyMass F A ∘ phaseTime (37/9) A 8) (8*j))≤1 := by
+  have H := (SixPhaseCertificate.sound sixPhase075_verified hl hr p src prof mono hzero).trans
+    (show (((4532807 / 4752000) : ℚ) : ℝ)≤1 by norm_num)
+  simpa [sixPhase075, Function.comp_def, Finset.sum_range_succ, add_assoc] using H
+
+def sixPhase076 : SixPhaseCertificate 32 42 8 2 where
+  rows := ![.basic (.mono 4 5), .basic (.mono 5 6), .basic (.mono 6 7), .basic (.mono 7 8), .basic (.mono 8 9), .basic (.mono 10 11), .basic (.mono 13 14), .basic (.mono 14 15), .basic (.mono 15 16), .basic (.mono 16 17), .basic (.mono 18 19), .basic (.mono 19 20), .basic (.mono 20 21), .basic (.mono 28 29), .basic (.mono 29 30), .reduced 38 1 1 (by decide) 8 ![⟨(33593 / 39600), (90317 / 103950), 6, 6, 0, false⟩, ⟨(90317 / 103950), (27649 / 31185), 2, 9, 0, false⟩, ⟨(27649 / 31185), (12139 / 13475), 8, 4, 0, false⟩, ⟨(12139 / 13475), (36887 / 39600), 4, 7, 0, false⟩, ⟨(33593 / 39600), (206917 / 242550), 5, 7, 1, false⟩, ⟨(206917 / 242550), (10207 / 11550), 6, 6, 1, false⟩, ⟨(10207 / 11550), (64213 / 69300), 7, 5, 1, false⟩, ⟨(64213 / 69300), (36887 / 39600), 8, 4, 1, false⟩], .reduced 39 1 1 (by decide) 8 ![⟨(757 / 990), (90317 / 115500), 8, 5, 0, false⟩, ⟨(90317 / 115500), (27649 / 34650), 2, 10, 0, false⟩, ⟨(27649 / 34650), (57527 / 69300), 4, 8, 0, false⟩, ⟨(57527 / 69300), (67147 / 79200), 6, 6, 0, false⟩, ⟨(90317 / 115500), (27649 / 34650), 2, 10, 1, false⟩, ⟨(27649 / 34650), (84433 / 103950), 3, 9, 1, false⟩, ⟨(84433 / 103950), (57527 / 69300), 4, 8, 1, false⟩, ⟨(57527 / 69300), (67147 / 79200), 5, 7, 1, false⟩], .basic (.span 41), .reduced 8 1 5 (by decide) 1 ![⟨(132983 / 39600), (34073 / 9900), 8, 1, 0, false⟩], .reduced 9 1 4 (by decide) 3 ![⟨(12967 / 3960), (57527 / 17325), 4, 2, 0, false⟩, ⟨(57527 / 17325), (265957 / 79200), 8, 1, 0, false⟩, ⟨(12967 / 3960), (57527 / 17325), 4, 2, 1, false⟩], .reduced 10 1 4 (by decide) 2 ![⟨(3829 / 1200), (25933 / 7920), 4, 2, 0, false⟩, ⟨(3829 / 1200), (25933 / 7920), 4, 2, 1, false⟩], .reduced 11 1 4 (by decide) 3 ![⟨(12139 / 3850), (22973 / 7200), 4, 2, 0, false⟩, ⟨(30761 / 9900), (12139 / 3850), 9, 1, 1, false⟩, ⟨(12139 / 3850), (22973 / 7200), 4, 2, 1, false⟩], .reduced 17 1 3 (by decide) 4 ![⟨(51583 / 19800), (90317 / 34650), 6, 2, 0, false⟩, ⟨(90317 / 34650), (27649 / 10395), 2, 3, 0, false⟩, ⟨(51583 / 19800), (10207 / 3850), 6, 2, 1, false⟩, ⟨(10207 / 3850), (212941 / 79200), 9, 1, 1, false⟩], .reduced 19 1 3 (by decide) 2 ![⟨(1609 / 660), (199687 / 79200), 6, 2, 0, false⟩, ⟨(1609 / 660), (199687 / 79200), 6, 2, 1, false⟩], .reduced 20 1 3 (by decide) 4 ![⟨(93227 / 39600), (55351 / 23100), 10, 1, 0, false⟩, ⟨(55351 / 23100), (9653 / 3960), 6, 2, 0, false⟩, ⟨(163151 / 69300), (84433 / 34650), 3, 3, 1, false⟩, ⟨(84433 / 34650), (9653 / 3960), 6, 2, 1, false⟩], .reduced 25 1 2 (by decide) 5 ![⟨(4259 / 2200), (90317 / 46200), 8, 2, 0, false⟩, ⟨(90317 / 46200), (27649 / 13860), 2, 4, 0, false⟩, ⟨(27649 / 13860), (6397 / 3168), 10, 1, 0, false⟩, ⟨(4259 / 2200), (90317 / 46200), 5, 3, 1, false⟩, ⟨(90317 / 46200), (27649 / 13860), 2, 4, 1, false⟩], .reduced 29 1 2 (by decide) 4 ![⟨(6341 / 3960), (57527 / 34650), 4, 4, 0, false⟩, ⟨(57527 / 34650), (133417 / 79200), 6, 3, 0, false⟩, ⟨(6341 / 3960), (57527 / 34650), 4, 4, 1, false⟩, ⟨(57527 / 34650), (133417 / 79200), 8, 2, 1, false⟩], .early 40, .reduced 4 5 5 (by decide) 1 ![⟨(132983 / 39600), (74773 / 19800), 8, 1, 0, false⟩], .reduced 5 4 5 (by decide) 1 ![⟨(132983 / 39600), (58493 / 15840), 8, 1, 0, false⟩], .basic (.window [0, 0, 28]), .basic (.window [8, 9, 30, 30])]
+  weight := ![(1 / 2), (3 / 2), (3 / 2), (3 / 2), (7 / 4), 2, 1, 1, 1, 1, 1, 1, 1, (1 / 2), (1 / 2), 1, 1, (5 / 2), 1, (1 / 2), (5 / 2), (1 / 2), 1, 2, 2, 1, 1, 1, (1 / 2), 1, (1 / 2), (1 / 4)]
+  measured := [0, 8, 16, 24, 32, 40]
+  low := (3313 / 4950)
+  high := (2209 / 3300)
+
+theorem sixPhase076_verified : sixPhase076.Verified ((31672493 / 33264000) : ℚ) := by
+  exact (show sixPhase076.FastVerified ((31672493 / 33264000) : ℚ) from by decide +kernel).toVerified
+
+theorem sixPhase076_upper
+    {S : ℕ→AddSubmonoid ℕ} {r : ℕ→ℝ} {F : ℝ→ℝ} {A : ℝ}
+    (hl : (((3313 / 4950) : ℚ) : ℝ)≤A) (hr : A≤(((2209 / 3300) : ℚ) : ℝ))
+    (p : JSP000299.RealizedPrefixLimit S r F) (src : SixForbiddenProfile S r F A 2)
+    (prof : TruePhaseProfile (28/3) (37/9) A 8 (aperyMass F A ∘ phaseTime (37/9) A 8))
+    (mono : Monotone (aperyMass F A)) (hzero : F (37/9-6*A)=0) :
+    (∑ j∈Finset.range 6,(aperyMass F A ∘ phaseTime (37/9) A 8) (8*j))≤1 := by
+  have H := (SixPhaseCertificate.sound sixPhase076_verified hl hr p src prof mono hzero).trans
+    (show (((31672493 / 33264000) : ℚ) : ℝ)≤1 by norm_num)
+  simpa [sixPhase076, Function.comp_def, Finset.sum_range_succ, add_assoc] using H
+
+def sixPhase077 : SixPhaseCertificate 32 42 8 2 where
+  rows := ![.basic (.mono 4 5), .basic (.mono 5 6), .basic (.mono 6 7), .basic (.mono 7 8), .basic (.mono 8 9), .basic (.mono 10 11), .basic (.mono 13 14), .basic (.mono 14 15), .basic (.mono 15 16), .basic (.mono 16 17), .basic (.mono 18 19), .basic (.mono 19 20), .basic (.mono 28 29), .basic (.mono 29 30), .reduced 38 1 1 (by decide) 8 ![⟨(67147 / 79200), (135482 / 155925), 6, 6, 0, false⟩, ⟨(135482 / 155925), (55301 / 62370), 2, 9, 0, false⟩, ⟨(55301 / 62370), (109264 / 121275), 8, 4, 0, false⟩, ⟨(109264 / 121275), (9217 / 9900), 4, 7, 0, false⟩, ⟨(67147 / 79200), (413843 / 485100), 5, 7, 1, false⟩, ⟨(413843 / 485100), (183727 / 207900), 6, 6, 1, false⟩, ⟨(183727 / 207900), (5351 / 5775), 7, 5, 1, false⟩, ⟨(5351 / 5775), (9217 / 9900), 8, 4, 1, false⟩], .reduced 39 1 1 (by decide) 8 ![⟨(1513 / 1980), (67741 / 86625), 8, 5, 0, false⟩, ⟨(67741 / 86625), (55301 / 69300), 2, 10, 0, false⟩, ⟨(55301 / 69300), (57529 / 69300), 4, 8, 0, false⟩, ⟨(57529 / 69300), (16777 / 19800), 6, 6, 0, false⟩, ⟨(67741 / 86625), (55301 / 69300), 2, 10, 1, false⟩, ⟨(55301 / 69300), (506621 / 623700), 3, 9, 1, false⟩, ⟨(506621 / 623700), (57529 / 69300), 4, 8, 1, false⟩, ⟨(57529 / 69300), (16777 / 19800), 5, 7, 1, false⟩], .basic (.span 41), .reduced 8 1 5 (by decide) 1 ![⟨(265957 / 79200), (8518 / 2475), 8, 1, 0, false⟩], .reduced 9 1 4 (by decide) 3 ![⟨(25933 / 7920), (57529 / 17325), 4, 2, 0, false⟩, ⟨(57529 / 17325), (66487 / 19800), 8, 1, 0, false⟩, ⟨(25933 / 7920), (57529 / 17325), 4, 2, 1, false⟩], .reduced 10 1 4 (by decide) 2 ![⟨(22973 / 7200), (2161 / 660), 4, 2, 0, false⟩, ⟨(22973 / 7200), (2161 / 660), 4, 2, 1, false⟩], .reduced 11 1 4 (by decide) 3 ![⟨(54632 / 17325), (5743 / 1800), 4, 2, 0, false⟩, ⟨(61519 / 19800), (54632 / 17325), 9, 1, 1, false⟩, ⟨(54632 / 17325), (5743 / 1800), 4, 2, 1, false⟩], .reduced 17 1 3 (by decide) 4 ![⟨(103157 / 39600), (135482 / 51975), 6, 2, 0, false⟩, ⟨(135482 / 51975), (55301 / 20790), 2, 3, 0, false⟩, ⟨(103157 / 39600), (183727 / 69300), 6, 2, 1, false⟩, ⟨(183727 / 69300), (53231 / 19800), 9, 1, 1, false⟩], .reduced 19 1 3 (by decide) 2 ![⟨(9653 / 3960), (16639 / 6600), 6, 2, 0, false⟩, ⟨(9653 / 3960), (16639 / 6600), 6, 2, 1, false⟩], .reduced 20 1 3 (by decide) 4 ![⟨(186433 / 79200), (13841 / 5775), 10, 1, 0, false⟩, ⟨(13841 / 5775), (2413 / 990), 6, 2, 0, false⟩, ⟨(13597 / 5775), (506621 / 207900), 3, 3, 1, false⟩, ⟨(506621 / 207900), (2413 / 990), 6, 2, 1, false⟩], .reduced 25 1 2 (by decide) 5 ![⟨(76649 / 39600), (67741 / 34650), 8, 2, 0, false⟩, ⟨(67741 / 34650), (55301 / 27720), 2, 4, 0, false⟩, ⟨(55301 / 27720), (533 / 264), 10, 1, 0, false⟩, ⟨(76649 / 39600), (67741 / 34650), 5, 3, 1, false⟩, ⟨(67741 / 34650), (55301 / 27720), 2, 4, 1, false⟩], .reduced 28 1 2 (by decide) 3 ![⟨(133417 / 79200), (183727 / 103950), 6, 3, 0, false⟩, ⟨(183727 / 103950), (2917 / 1650), 8, 2, 0, false⟩, ⟨(133417 / 79200), (2917 / 1650), 8, 2, 1, false⟩], .reduced 29 1 2 (by decide) 4 ![⟨(12679 / 7920), (57529 / 34650), 4, 4, 0, false⟩, ⟨(57529 / 34650), (33347 / 19800), 6, 3, 0, false⟩, ⟨(12679 / 7920), (57529 / 34650), 4, 4, 1, false⟩, ⟨(57529 / 34650), (33347 / 19800), 8, 2, 1, false⟩], .early 40, .reduced 4 5 5 (by decide) 1 ![⟨(265957 / 79200), (2077 / 550), 8, 1, 0, false⟩], .reduced 5 4 5 (by decide) 1 ![⟨(265957 / 79200), (14623 / 3960), 8, 1, 0, false⟩], .basic (.window [0, 0, 28]), .basic (.window [8, 9, 30, 30])]
+  weight := ![(1 / 2), (3 / 2), (3 / 2), (3 / 2), (7 / 4), 2, 1, 1, 1, 1, 1, 1, (1 / 2), (1 / 2), 1, 1, (5 / 2), 1, (1 / 2), (5 / 2), (1 / 2), 1, 2, 1, 1, 1, 1, 1, (1 / 2), 1, (1 / 2), (1 / 4)]
+  measured := [0, 8, 16, 24, 32, 40]
+  low := (2209 / 3300)
+  high := (1657 / 2475)
+
+theorem sixPhase077_verified : sixPhase077.Verified ((31623527 / 33264000) : ℚ) := by
+  exact (show sixPhase077.FastVerified ((31623527 / 33264000) : ℚ) from by decide +kernel).toVerified
+
+theorem sixPhase077_upper
+    {S : ℕ→AddSubmonoid ℕ} {r : ℕ→ℝ} {F : ℝ→ℝ} {A : ℝ}
+    (hl : (((2209 / 3300) : ℚ) : ℝ)≤A) (hr : A≤(((1657 / 2475) : ℚ) : ℝ))
+    (p : JSP000299.RealizedPrefixLimit S r F) (src : SixForbiddenProfile S r F A 2)
+    (prof : TruePhaseProfile (28/3) (37/9) A 8 (aperyMass F A ∘ phaseTime (37/9) A 8))
+    (mono : Monotone (aperyMass F A)) (hzero : F (37/9-6*A)=0) :
+    (∑ j∈Finset.range 6,(aperyMass F A ∘ phaseTime (37/9) A 8) (8*j))≤1 := by
+  have H := (SixPhaseCertificate.sound sixPhase077_verified hl hr p src prof mono hzero).trans
+    (show (((31623527 / 33264000) : ℚ) : ℝ)≤1 by norm_num)
+  simpa [sixPhase077, Function.comp_def, Finset.sum_range_succ, add_assoc] using H
+
+def sixPhase078 : SixPhaseCertificate 32 42 8 2 where
+  rows := ![.basic (.mono 4 5), .basic (.mono 5 6), .basic (.mono 6 7), .basic (.mono 7 8), .basic (.mono 8 9), .basic (.mono 10 11), .basic (.mono 13 14), .basic (.mono 14 15), .basic (.mono 15 16), .basic (.mono 16 17), .basic (.mono 18 19), .basic (.mono 19 20), .basic (.mono 28 29), .basic (.mono 29 30), .reduced 38 1 1 (by decide) 8 ![⟨(16777 / 19800), (38711 / 44550), 6, 6, 0, false⟩, ⟨(38711 / 44550), (27652 / 31185), 2, 9, 0, false⟩, ⟨(27652 / 31185), (15611 / 17325), 8, 4, 0, false⟩, ⟨(15611 / 17325), (12283 / 13200), 4, 7, 0, false⟩, ⟨(16777 / 19800), (103463 / 121275), 5, 7, 1, false⟩, ⟨(103463 / 121275), (45932 / 51975), 6, 6, 1, false⟩, ⟨(45932 / 51975), (9173 / 9900), 7, 5, 1, false⟩, ⟨(9173 / 9900), (12283 / 13200), 8, 4, 1, false⟩], .reduced 39 1 1 (by decide) 8 ![⟨(42 / 55), (38711 / 49500), 8, 5, 0, false⟩, ⟨(38711 / 49500), (13826 / 17325), 2, 10, 0, false⟩, ⟨(13826 / 17325), (19177 / 23100), 4, 8, 0, false⟩, ⟨(19177 / 23100), (67069 / 79200), 6, 6, 0, false⟩, ⟨(38711 / 49500), (13826 / 17325), 2, 10, 1, false⟩, ⟨(13826 / 17325), (126661 / 155925), 3, 9, 1, false⟩, ⟨(126661 / 155925), (19177 / 23100), 4, 8, 1, false⟩, ⟨(19177 / 23100), (67069 / 79200), 5, 7, 1, false⟩], .basic (.span 41), .reduced 8 1 5 (by decide) 1 ![⟨(66487 / 19800), (11357 / 3300), 8, 1, 0, false⟩], .reduced 9 1 4 (by decide) 3 ![⟨(2161 / 660), (19177 / 5775), 4, 2, 0, false⟩, ⟨(19177 / 5775), (265939 / 79200), 8, 1, 0, false⟩, ⟨(2161 / 660), (19177 / 5775), 4, 2, 1, false⟩], .reduced 10 1 4 (by decide) 2 ![⟨(5743 / 1800), (25931 / 7920), 4, 2, 0, false⟩, ⟨(5743 / 1800), (25931 / 7920), 4, 2, 1, false⟩], .reduced 11 1 4 (by decide) 3 ![⟨(15611 / 4950), (7657 / 2400), 4, 2, 0, false⟩, ⟨(15379 / 4950), (15611 / 4950), 9, 1, 1, false⟩, ⟨(15611 / 4950), (7657 / 2400), 4, 2, 1, false⟩], .reduced 17 1 3 (by decide) 4 ![⟨(25787 / 9900), (38711 / 14850), 6, 2, 0, false⟩, ⟨(38711 / 14850), (27652 / 10395), 2, 3, 0, false⟩, ⟨(25787 / 9900), (45932 / 17325), 6, 2, 1, false⟩, ⟨(45932 / 17325), (70969 / 26400), 9, 1, 1, false⟩], .reduced 19 1 3 (by decide) 2 ![⟨(2413 / 990), (199649 / 79200), 6, 2, 0, false⟩, ⟨(2413 / 990), (199649 / 79200), 6, 2, 1, false⟩], .reduced 20 1 3 (by decide) 4 ![⟨(46603 / 19800), (2637 / 1100), 10, 1, 0, false⟩, ⟨(2637 / 1100), (3217 / 1320), 6, 2, 0, false⟩, ⟨(23311 / 9900), (126661 / 51975), 3, 3, 1, false⟩, ⟨(126661 / 51975), (3217 / 1320), 6, 2, 1, false⟩], .reduced 25 1 2 (by decide) 5 ![⟨(19159 / 9900), (38711 / 19800), 8, 2, 0, false⟩, ⟨(38711 / 19800), (6913 / 3465), 2, 4, 0, false⟩, ⟨(6913 / 3465), (6395 / 3168), 10, 1, 0, false⟩, ⟨(19159 / 9900), (38711 / 19800), 5, 3, 1, false⟩, ⟨(38711 / 19800), (6913 / 3465), 2, 4, 1, false⟩], .reduced 28 1 2 (by decide) 3 ![⟨(33347 / 19800), (91864 / 51975), 6, 3, 0, false⟩, ⟨(91864 / 51975), (34997 / 19800), 8, 2, 0, false⟩, ⟨(33347 / 19800), (34997 / 19800), 8, 2, 1, false⟩], .reduced 29 1 2 (by decide) 4 ![⟨(3169 / 1980), (19177 / 11550), 4, 4, 0, false⟩, ⟨(19177 / 11550), (44453 / 26400), 6, 3, 0, false⟩, ⟨(3169 / 1980), (19177 / 11550), 4, 4, 1, false⟩, ⟨(19177 / 11550), (44453 / 26400), 8, 2, 1, false⟩], .early 40, .reduced 4 5 5 (by decide) 1 ![⟨(66487 / 19800), (74771 / 19800), 8, 1, 0, false⟩], .reduced 5 4 5 (by decide) 1 ![⟨(66487 / 19800), (6499 / 1760), 8, 1, 0, false⟩], .basic (.window [0, 0, 28]), .basic (.window [8, 9, 30, 30])]
+  weight := ![(1 / 2), (3 / 2), (3 / 2), (3 / 2), (7 / 4), 2, 1, 1, 1, 1, 1, 1, (1 / 2), (1 / 2), 1, 1, (5 / 2), 1, (1 / 2), (5 / 2), (1 / 2), 1, 2, 1, 1, 1, 1, 1, (1 / 2), 1, (1 / 2), (1 / 4)]
+  measured := [0, 8, 16, 24, 32, 40]
+  low := (1657 / 2475)
+  high := (6629 / 9900)
+
+theorem sixPhase078_verified : sixPhase078.Verified ((2870191 / 3024000) : ℚ) := by
+  exact (show sixPhase078.FastVerified ((2870191 / 3024000) : ℚ) from by decide +kernel).toVerified
+
+theorem sixPhase078_upper
+    {S : ℕ→AddSubmonoid ℕ} {r : ℕ→ℝ} {F : ℝ→ℝ} {A : ℝ}
+    (hl : (((1657 / 2475) : ℚ) : ℝ)≤A) (hr : A≤(((6629 / 9900) : ℚ) : ℝ))
+    (p : JSP000299.RealizedPrefixLimit S r F) (src : SixForbiddenProfile S r F A 2)
+    (prof : TruePhaseProfile (28/3) (37/9) A 8 (aperyMass F A ∘ phaseTime (37/9) A 8))
+    (mono : Monotone (aperyMass F A)) (hzero : F (37/9-6*A)=0) :
+    (∑ j∈Finset.range 6,(aperyMass F A ∘ phaseTime (37/9) A 8) (8*j))≤1 := by
+  have H := (SixPhaseCertificate.sound sixPhase078_verified hl hr p src prof mono hzero).trans
+    (show (((2870191 / 3024000) : ℚ) : ℝ)≤1 by norm_num)
+  simpa [sixPhase078, Function.comp_def, Finset.sum_range_succ, add_assoc] using H
+
+def sixPhase079 : SixPhaseCertificate 32 42 8 2 where
+  rows := ![.basic (.mono 4 5), .basic (.mono 5 6), .basic (.mono 6 7), .basic (.mono 7 8), .basic (.mono 8 9), .basic (.mono 10 11), .basic (.mono 13 14), .basic (.mono 14 15), .basic (.mono 15 16), .basic (.mono 16 17), .basic (.mono 18 19), .basic (.mono 19 20), .basic (.mono 28 29), .basic (.mono 29 30), .reduced 38 1 1 (by decide) 8 ![⟨(67069 / 79200), (3011 / 3465), 6, 6, 0, false⟩, ⟨(3011 / 3465), (7901 / 8910), 2, 9, 0, false⟩, ⟨(7901 / 8910), (7286 / 8085), 8, 4, 0, false⟩, ⟨(7286 / 8085), (3683 / 3960), 4, 7, 0, false⟩, ⟨(67069 / 79200), (59123 / 69300), 5, 7, 1, false⟩, ⟨(59123 / 69300), (8749 / 9900), 6, 6, 1, false⟩, ⟨(8749 / 9900), (6421 / 6930), 7, 5, 1, false⟩, ⟨(6421 / 6930), (3683 / 3960), 8, 4, 1, false⟩], .reduced 39 1 1 (by decide) 8 ![⟨(1511 / 1980), (3011 / 3850), 8, 5, 0, false⟩, ⟨(3011 / 3850), (7901 / 9900), 2, 10, 0, false⟩, ⟨(7901 / 9900), (8219 / 9900), 4, 8, 0, false⟩, ⟨(8219 / 9900), (6703 / 7920), 6, 6, 0, false⟩, ⟨(3011 / 3850), (7901 / 9900), 2, 10, 1, false⟩, ⟨(7901 / 9900), (24127 / 29700), 3, 9, 1, false⟩, ⟨(24127 / 29700), (8219 / 9900), 4, 8, 1, false⟩, ⟨(8219 / 9900), (6703 / 7920), 5, 7, 1, false⟩], .basic (.span 41), .reduced 8 1 5 (by decide) 1 ![⟨(265939 / 79200), (3407 / 990), 8, 1, 0, false⟩], .reduced 9 1 4 (by decide) 3 ![⟨(25931 / 7920), (8219 / 2475), 4, 2, 0, false⟩, ⟨(8219 / 2475), (26593 / 7920), 8, 1, 0, false⟩, ⟨(25931 / 7920), (8219 / 2475), 4, 2, 1, false⟩], .reduced 10 1 4 (by decide) 2 ![⟨(7657 / 2400), (2593 / 792), 4, 2, 0, false⟩, ⟨(7657 / 2400), (2593 / 792), 4, 2, 1, false⟩], .reduced 11 1 4 (by decide) 3 ![⟨(3643 / 1155), (2297 / 720), 4, 2, 0, false⟩, ⟨(61513 / 19800), (3643 / 1155), 9, 1, 1, false⟩, ⟨(3643 / 1155), (2297 / 720), 4, 2, 1, false⟩], .reduced 17 1 3 (by decide) 4 ![⟨(103139 / 39600), (3011 / 1155), 6, 2, 0, false⟩, ⟨(3011 / 1155), (7901 / 2970), 2, 3, 0, false⟩, ⟨(103139 / 39600), (8749 / 3300), 6, 2, 1, false⟩, ⟨(8749 / 3300), (21289 / 7920), 9, 1, 1, false⟩], .reduced 19 1 3 (by decide) 2 ![⟨(3217 / 1320), (19963 / 7920), 6, 2, 0, false⟩, ⟨(3217 / 1320), (19963 / 7920), 6, 2, 1, false⟩], .reduced 20 1 3 (by decide) 3 ![⟨(186391 / 79200), (5539 / 2310), 10, 1, 0, false⟩, ⟨(5539 / 2310), (965 / 396), 6, 2, 0, false⟩, ⟨(16319 / 6930), (965 / 396), 3, 3, 1, false⟩], .reduced 25 1 2 (by decide) 5 ![⟨(25541 / 13200), (3011 / 1540), 8, 2, 0, false⟩, ⟨(3011 / 1540), (7901 / 3960), 2, 4, 0, false⟩, ⟨(7901 / 3960), (3197 / 1584), 10, 1, 0, false⟩, ⟨(25541 / 13200), (3011 / 1540), 5, 3, 1, false⟩, ⟨(3011 / 1540), (7901 / 3960), 2, 4, 1, false⟩], .reduced 28 1 2 (by decide) 2 ![⟨(44453 / 26400), (3499 / 1980), 6, 3, 0, false⟩, ⟨(44453 / 26400), (3499 / 1980), 8, 2, 1, false⟩], .reduced 29 1 2 (by decide) 4 ![⟨(12673 / 7920), (8219 / 4950), 4, 4, 0, false⟩, ⟨(8219 / 4950), (13333 / 7920), 6, 3, 0, false⟩, ⟨(12673 / 7920), (8219 / 4950), 4, 4, 1, false⟩, ⟨(8219 / 4950), (13333 / 7920), 8, 2, 1, false⟩], .early 40, .reduced 4 5 5 (by decide) 1 ![⟨(265939 / 79200), (7477 / 1980), 8, 1, 0, false⟩], .reduced 5 4 5 (by decide) 1 ![⟨(265939 / 79200), (5849 / 1584), 8, 1, 0, false⟩], .basic (.window [0, 0, 28]), .basic (.window [8, 9, 30, 30])]
+  weight := ![(1 / 2), (3 / 2), (3 / 2), (3 / 2), (7 / 4), 2, 1, 1, 1, 1, 1, 1, (1 / 2), (1 / 2), 1, 1, (5 / 2), 1, (1 / 2), (5 / 2), (1 / 2), 1, 2, 1, 1, 1, 1, 1, (1 / 2), 1, (1 / 2), (1 / 4)]
+  measured := [0, 8, 16, 24, 32, 40]
+  low := (6629 / 9900)
+  high := (221 / 330)
+
+theorem sixPhase079_verified : sixPhase079.Verified ((1260827 / 1330560) : ℚ) := by
+  exact (show sixPhase079.FastVerified ((1260827 / 1330560) : ℚ) from by decide +kernel).toVerified
+
+theorem sixPhase079_upper
+    {S : ℕ→AddSubmonoid ℕ} {r : ℕ→ℝ} {F : ℝ→ℝ} {A : ℝ}
+    (hl : (((6629 / 9900) : ℚ) : ℝ)≤A) (hr : A≤(((221 / 330) : ℚ) : ℝ))
+    (p : JSP000299.RealizedPrefixLimit S r F) (src : SixForbiddenProfile S r F A 2)
+    (prof : TruePhaseProfile (28/3) (37/9) A 8 (aperyMass F A ∘ phaseTime (37/9) A 8))
+    (mono : Monotone (aperyMass F A)) (hzero : F (37/9-6*A)=0) :
+    (∑ j∈Finset.range 6,(aperyMass F A ∘ phaseTime (37/9) A 8) (8*j))≤1 := by
+  have H := (SixPhaseCertificate.sound sixPhase079_verified hl hr p src prof mono hzero).trans
+    (show (((1260827 / 1330560) : ℚ) : ℝ)≤1 by norm_num)
+  simpa [sixPhase079, Function.comp_def, Finset.sum_range_succ, add_assoc] using H
+
+end JSP000299.Certificates.FiveSeven

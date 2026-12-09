@@ -1,0 +1,8 @@
+import JSP000299
+
+#check JSP000299.original_extremum_limits
+#check JSP000299.original_extremum_tendsto_on_deeply_divisible
+#print axioms JSP000299.original_extremum_limits
+#print axioms JSP000299.original_extremum_liminf
+#print axioms JSP000299.original_extremum_limsup
+#print axioms JSP000299.original_extremum_tendsto_on_deeply_divisible

@@ -1,0 +1,83 @@
+\section{覆盖范围与可复现性}\label{app:verify}
+补充卷是证明的一部分，而非可能方法的清单。
+它给出了所有有限例外的解析分支和实际采用的有理数参数划分。
+表~\ref{tab:comps} 列明各节及其固定数学源文件。
+\textsf{S1}--\textsf{S9} 是补充卷的章节标识。
+
+\begin{table}[ht]
+\small
+\centering
+\begin{tabular}{@{}lll@{}}
+\toprule
+补充章节 & 截断比例 & 参数划分的数学来源\\
+\midrule
+\textsf{S1} & \(c_7\) &
+ \artifact{61fa0c52369bb679eb36c8dd7738da48116b3313}{\core/sixth-neighborhood-two-layer-appendix.md}{两层例外的证明}\\
+\textsf{S2} & \(c_6=4/21\) &
+ \artifact{07e7327a5591cc2b271aa70698f107ef655db9af}{\core/fifth-neighborhood-variable-modulus.md}{可变模数与区间证明}\\
+\textsf{S3} & \(c_5=7/30\) &
+ \artifact{84dabad365fd8795373115ad746e1bc37922b300}{\core/quarter-neighborhood-variable-modulus.md}{分层不等式、强制缺口与奇偶性}\\
+\textsf{S4} & \(79/280\) &
+ \artifact{888feb699d0cbe8eb318c272f053d9843127f747}{\core/first-quarter-transition-exact.md}{端点法与两层分析}\\
+\textsf{S5} & \(921/3080\) &
+ \artifact{f63d38143475967c439abcd0449568c361934146}{\core/second-quarter-transition-exact.md}{三个区间带及混合多重和分析}\\
+\textsf{S6} & \(67/220\) &
+ \artifact{126678b501b7f363274c2c798e854321182eb8e8}{\high/THIRD-CROSSING-EXACT-LIMINF.md}{一至四层和普通网格}\\
+\textsf{S7} & \(23/60\) &
+ \artifact{505b9732dc92edd4b5533f6f9c198acd47ab7b26}{\core/first-central-crossing-exact.md}{内层及 17 份外围证书}\\
+\textsf{S8} & \(59/140\) &
+ \artifact{045b3f877dca93f7e4b335b262f74d6ee084a5a0}{\core/second-central-crossing-exact.md}{联合模数与余下仅有低段的情形}\\
+\textsf{S9} & \(37/84\) &
+ \artifact{82d329982efbfdccf9967cd23fa4bdc41f60ff8f}{\high/37-84-EXACT-LIMINF.md}{所有层数及最后的插值}\\
+\bottomrule
+\end{tabular}
+\caption{交叉点的精确上界。下界构造和由此得到的区间见表~\ref{tab:b}。}
+\label{tab:comps}
+\end{table}
+
+内部六个交叉点的验证安排如下。
+\begin{itemize}
+\item 对 \(79/280\) 和 \(921/3080\)，初等不等式加上小重数的面积界，将待处理范围缩减到层数较少的部分。
+第一个交叉点使用最早区间带的差值最大公因数及平移后的重复和，同时处理两种奇偶情形。
+第二个交叉点先用已选模数排除一个实际区间，再比较剩余区间带的居中混合和。
+解析论证及有理数不等式见 \textsf{S4} 和 \textsf{S5}。
+\item 在 \(67/220\) 处，普通的
+\artifact{6bd6e1b95c9b035286c7d2e2dd9bcf2d77780bbe}{\high/verify_third_crossing_ordinary_grid.py}{262 个单元的验证}
+覆盖不需要特别处理的分层单元，按 \(n\) 计的严格最大值为 \(11067/203060<3/55\)。
+四层范围的一个狭窄带用虚拟层另证。
+一层范围内的小商例外使用
+\artifact{659098c08055956c3dfbceca66077311f3490571}{\high/verify_third_crossing_one_layer.py}{有理数小商验证}。
+其余低层数论证见 \textsf{S6}。
+\item 在 \(23/60\) 处，一至五层使用来自真实模数和平移和集区间的缺口。
+外围范围用连续估计、均衡截断界、17 条经核验的有理数组合及主文中的六层尾部计算覆盖；其联合覆盖由
+\artifact{a986bb814d04bba14b36a88e21c1139732b372b9}{\core/verify-first-central-outer-layers.py}{精确的外围分层程序}
+核验。
+\item 在 \(59/140\) 处，三层范围的中段使用
+\artifact{2952a1f944b382a7e119dca8c92a227e75b53a62}{\core/verify-cap-59-140-middle-boxes.py}{分辨率为 \(H=84,168\) 的双参数验证}。
+有 94 个粗矩形和 48 个细矩形由证书直接控制。
+余下 23 个矩形按 \(\beta=5/4\) 分在两侧，用两个显式的解析三带论证处理。
+其余四层、五层及三层低段的检查器见 \textsf{S8}，其中也说明了每个被排除矩形必须满足的条件。
+\item 在 \(37/84\) 处，最终的三层
+\artifact{7fab253bfad1e51bde0b613cce09e2a847d18f8e}{\high/verify_37_84_final_three_layer_boxes.py}{检查器}
+包括 175 个矩形。其中 114 个被精确的必要条件排除，61 个由有理数对偶证书核验。
+两段
+\artifact{232091287a47827b28747c07ba7c34d9f96d921a}{\high/verify_37_84_outer_four_layers.py}{四层外围区间}
+各有 20 个单元，上界分别为 \(17549/17550\) 和 \(39763/40320\)。
+内部的
+\artifact{20e20e11ae5504c8fdb054b8ef0e53764bd4fb0d}{\core/verify-cap-37-84-four-layer-boxes.py}{四层验证}
+包括 215 个通过的粗单元、71 个通过的子单元、一个解析排除、四个利用反射或增长通过的单元，以及对最后四个单元按密度分类的证明。
+稀疏分支直接通过三个单元，另外通过四个 \(H=288\) 的细单元；稠密分支已在主文中证明。
+五至十六层及小重数尾部见 \textsf{S9}。
+\end{itemize}
+
+配套证据包提供固定提交和文件路径清单及 Git blob 摘要、文件校验和、精确源代码与文件准备脚本。
+补充卷按上述顺序排版固定的数学证明。
+若要运行而不只是阅读证书程序，需要该证据包；请按其中的依赖和运行说明操作。
+准备好复算文件后，对最后几个细单元运行的最简命令是：
+\begin{quote}\ttfamily\small
+export OPENBLAS\_NUM\_THREADS=1 OMP\_NUM\_THREADS=1\\
+\hspace*{1em}python replay/verify-cap-37-84-four-layer-boxes.py sparse288
+\end{quote}
+预期的实质性输出是 \texttt{PASS sparse288 288 4}。
+数值搜寻可以使用 NumPy 和 SciPy；结论仅取决于约束列表的数学有效性以及检查器执行的精确有理数比较，并不取决于求解器的状态或误差容限。
+本文不声称已经过 Lean 验证。

@@ -1,0 +1,111 @@
+\section{Coverage and reproducibility}\label{app:verify}
+The supplement is part of the proof, rather than a list of
+possible approaches. It gives the analytic branches and the
+actual rational cap partitions for all finite exceptions.
+Table~\ref{tab:comps} identifies those sections and their
+immutable mathematical inputs. The names \textsf{S1}--\textsf{S9}
+are section labels in the supplementary volume.
+
+\begin{table}[ht]
+\small
+\centering
+\begin{tabular}{@{}lll@{}}
+\toprule
+Supplement & Cap & Mathematical source for the case partition\\
+\midrule
+\textsf{S1} & \(c_7\) &
+ \artifact{61fa0c52369bb679eb36c8dd7738da48116b3313}{\core/sixth-neighborhood-two-layer-appendix.md}{Exceptional two-layer proof}\\
+\textsf{S2} & \(c_6=4/21\) &
+ \artifact{07e7327a5591cc2b271aa70698f107ef655db9af}{\core/fifth-neighborhood-variable-modulus.md}{Variable-modulus and interval proof}\\
+\textsf{S3} & \(c_5=7/30\) &
+ \artifact{84dabad365fd8795373115ad746e1bc37922b300}{\core/quarter-neighborhood-variable-modulus.md}{Layer rows, forced gaps and parity}\\
+\textsf{S4} & \(79/280\) &
+ \artifact{888feb699d0cbe8eb318c272f053d9843127f747}{\core/first-quarter-transition-exact.md}{Endpoint and two-layer analysis}\\
+\textsf{S5} & \(921/3080\) &
+ \artifact{f63d38143475967c439abcd0449568c361934146}{\core/second-quarter-transition-exact.md}{Three-band and mixed-fold analysis}\\
+\textsf{S6} & \(67/220\) &
+ \artifact{126678b501b7f363274c2c798e854321182eb8e8}{\high/THIRD-CROSSING-EXACT-LIMINF.md}{One through four layers and ordinary grid}\\
+\textsf{S7} & \(23/60\) &
+ \artifact{505b9732dc92edd4b5533f6f9c198acd47ab7b26}{\core/first-central-crossing-exact.md}{Interior layers and 17 outer certificates}\\
+\textsf{S8} & \(59/140\) &
+ \artifact{045b3f877dca93f7e4b335b262f74d6ee084a5a0}{\core/second-central-crossing-exact.md}{Joint moduli and residual low-only cases}\\
+\textsf{S9} & \(37/84\) &
+ \artifact{82d329982efbfdccf9967cd23fa4bdc41f60ff8f}{\high/37-84-EXACT-LIMINF.md}{All layer counts and final interpolation}\\
+\bottomrule
+\end{tabular}
+\caption{Exact crossing upper bounds. The lower constructions and
+the resulting intervals are in Table~\ref{tab:b}.}
+\label{tab:comps}
+\end{table}
+
+The six interior checks have the following organization.
+\begin{itemize}
+\item At \(79/280\) and \(921/3080\), elementary rows and a
+small-multiplicity area bound leave only low-layer portions.
+The first crossing uses the difference gcd of the earliest band
+and shifted repeated sums, with both parity cases covered.
+At the second crossing, selected moduli first forbid an interval
+of true elements; the surviving bands are treated by comparing
+their centered mixed sums. The analytic arguments and rational
+rows are supplied in \textsf{S4} and \textsf{S5}.
+\item At \(67/220\), the ordinary
+\artifact{6bd6e1b95c9b035286c7d2e2dd9bcf2d77780bbe}{\high/verify_third_crossing_ordinary_grid.py}{262-cell verification}
+covers the unobstructed layer cells and has strict maximum
+\(11067/203060<3/55\) in units of \(n\).
+A narrow four-layer strip is a separate virtual-layer proof.
+The one-layer exceptional small quotient uses
+\artifact{659098c08055956c3dfbceca66077311f3490571}{\high/verify_third_crossing_one_layer.py}{rational quotient checks}.
+The remaining low-layer arguments are in \textsf{S6}.
+\item At \(23/60\), the layers one through five use the gaps
+forced by true moduli and translated sum intervals. The outer
+range is covered by the continuous estimate, the balanced
+truncation bound, 17 checked rational combinations, and the
+six-layer tail calculation in the main text; their joint
+coverage is checked by
+\artifact{a986bb814d04bba14b36a88e21c1139732b372b9}{\core/verify-first-central-outer-layers.py}{the exact outer-layer program}.
+\item At \(59/140\), the three-layer middle window needs
+\artifact{2952a1f944b382a7e119dca8c92a227e75b53a62}{\core/verify-cap-59-140-middle-boxes.py}{the \(H=84,168\) two-parameter verification}.
+There are 94 paid coarse boxes and 48 paid finer ones.
+The 23 remaining boxes enter two explicit analytic
+three-band arguments, at opposite sides of \(\beta=5/4\).
+The other four- and five-layer and low-three-layer checkers
+are identified in \textsf{S8}, with the required criterion
+for every excluded box.
+\item At \(37/84\), the final three-layer
+\artifact{7fab253bfad1e51bde0b613cce09e2a847d18f8e}{\high/verify_37_84_final_three_layer_boxes.py}{checker}
+has 175 boxes, of which 114 are excluded by exact necessary
+conditions and 61 are certified by rational duals.
+The two
+\artifact{232091287a47827b28747c07ba7c34d9f96d921a}{\high/verify_37_84_outer_four_layers.py}{four-layer outer strips}
+have 20 cells each, bounded respectively by \(17549/17550\)
+and \(39763/40320\). The interior
+\artifact{20e20e11ae5504c8fdb054b8ef0e53764bd4fb0d}{\core/verify-cap-37-84-four-layer-boxes.py}{four-layer verification}
+has 215 coarse passes, 71 child passes, one analytic exclusion,
+four reflection/growth passes, and a four-cell density split.
+The sparse branch has three direct cells and four fine
+\(H=288\) cells; the dense branch was proved in the main text.
+The five through sixteen layers and the small-multiplicity
+tail are justified in \textsf{S9}.
+\end{itemize}
+
+The accompanying evidence packet provides a manifest of
+immutable commit and file paths with Git blob hashes, file
+checksums, the exact sources, and a staging script. The
+supplement is a typeset rendering of the pinned mathematical
+sections, assembled in the order just given. The packet is
+needed to run, rather than merely read, the certificate
+programs. Follow its dependency and execution instructions.
+A minimal run of the final fine cells, after staging the
+replay files, is
+\begin{quote}\ttfamily\small
+export OPENBLAS\_NUM\_THREADS=1 OMP\_NUM\_THREADS=1\\
+\hspace*{1em}python replay/verify-cap-37-84-four-layer-boxes.py sparse288
+\end{quote}
+The expected substantive output is
+\texttt{PASS sparse288 288 4}.
+The numerical search is allowed to use NumPy and SciPy; the
+conclusion is conditional only on the list of valid
+mathematical rows and the exact rational comparisons performed
+by the checkers, not on a solver status or tolerance.
+No Lean verification of this manuscript is asserted.
+
