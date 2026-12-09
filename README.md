@@ -19,7 +19,6 @@ Knowing the two endpoints does not determine the full set of subsequential
 limits or give an exact formula at every finite $n$ for $0<c<1$.
 
 - [Manuscript](paper/main.pdf) ([LaTeX](paper/main.tex))
-- [中文稿](paper-zh/main-zh.pdf)
 - [Proof supplement](paper/supplement.pdf) and [exact certificate inputs](evidence/README.md)
 - [Lean sources, statement, and replay instructions](lean/README.md)
 
