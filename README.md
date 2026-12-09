@@ -1,16 +1,22 @@
-# Erdős #361: the exact lower limit
+# Erdős #361: exact lower and upper limits
 
-For a fixed real (c>0), let (F_c(n)) be the largest size of a subset of
-([1,lfloor cnfloor]) whose distinct elements never form a subset summing
-to (n). We give an explicit piecewise formula for the lower limit of
-(F_c(n)/n), for every (c>0). This same lower limit is attained along any
-sequence on which each fixed positive integer eventually divides (n).
+For **every fixed real $c>0$**, we give the **exact lower and upper limits** of
+$F_c(n)/n$ as $n$ tends to infinity, and verify both in one Lean theorem,
+[`JSP000299.original_extremum_limits`](lean/JSP000299/ExactExtremalLimits.lean).
+Here $F_c(n)$ is the maximum size of a subset of $\{1,\ldots,\lfloor cn\rfloor\}$
+with no subset of distinct elements summing to $n$.
 
-For instance, at (c=1/3) the lower limit is (1/12); the upper limit is
-(1/6). The unified Lean theorem combines the new lower-limit formula with
-[Matijasevick's upper limit](https://arxiv.org/abs/2611.17205). This repository
-does not claim the full set of subsequential limits or an exact finite-size
-formula for every (0<c<1).
+For example, when $c=1/3$, the lower limit is $1/12$ and the upper limit is $1/6$.
+
+**What is new.** This work gives the explicit piecewise lower-limit formula
+and its Lean proof. The lower limit is attained along every sequence of targets
+tending to infinity on which each fixed positive integer eventually divides the
+target. The upper limit is $c/2$ for $0<c<1$ and $c-1/2$ for $c\ge1$, by
+[Matijasevick's prior result](https://arxiv.org/abs/2611.17205), reused in the
+unified Lean theorem.
+
+Knowing the two endpoints does not determine the full set of subsequential
+limits or give an exact formula at every finite $n$ for $0<c<1$.
 
 - [Manuscript](paper/main.pdf) ([LaTeX](paper/main.tex))
 - [中文稿](paper-zh/main-zh.pdf)
